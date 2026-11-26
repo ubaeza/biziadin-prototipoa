@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>P07 · Catálogo y umbrales</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0F7A6C}a:hover{color:#0B5F54}
+.nav{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:#1F2328;text-decoration:none;font-size:15px}
+.nav:hover{background:#EEF1F4;color:#1F2328}
+.nav-on{background:#D5F0EA;color:#0B5F54;font-weight:700}
+.sem{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:12px;font-size:13px;font-weight:700;white-space:nowrap}
+.sem::before{content:"";width:8px;height:8px;border-radius:4px;background:currentColor}
+.s-bajo{background:#DCFCE7;color:#166534}.s-medio{background:#FEF3C7;color:#854D0E}.s-alto{background:#FEE2E2;color:#991B1B}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:#0F7A6C;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border:none;font-family:inherit}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 14px;border-radius:8px;background:#FFFFFF;color:#1F2328;font-size:14px;font-weight:700;text-decoration:none;border:1px solid #8C959F;font-family:inherit}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{font-size:13px;font-weight:700}
+.inp{height:42px;box-sizing:border-box;padding:0 12px;border:1px solid #8C959F;border-radius:8px;font-family:inherit;font-size:14px;background:#FFFFFF;color:#1F2328}
+.t1{font-size:14px;font-weight:700;padding:8px 0 4px}
+.t2{font-size:14px;padding:4px 0 4px 16px}
+.t3{font-size:13px;padding:3px 0 3px 32px;color:#424A53}
+.t4{font-size:13px;padding:6px 8px 6px 48px;border-radius:6px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #EAEEF2;font-size:14px}
+.tab{min-height:44px;padding:0 18px;border:0;border-bottom:3px solid transparent;background:none;font-family:inherit;font-size:15px;font-weight:700;color:#57606A;cursor:pointer}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12px;color:#57606A;text-transform:uppercase;letter-spacing:.03em;padding:8px 10px;border-bottom:1px solid #D0D7DE}
+.tbl td{padding:10px;border-bottom:1px solid #EAEEF2;vertical-align:top}
+.card{padding:20px;border-radius:12px;background:#FFFFFF;border:1px solid #D0D7DE}
+.who{font-size:13px;color:#424A53;padding:8px 12px;border-radius:8px;background:#EEF8F5;align-self:flex-start}
+.mini{width:56px;height:36px;box-sizing:border-box;padding:0 8px;border:1px solid #8C959F;border-radius:8px;font-family:inherit;font-size:14px;text-align:center}
+</style>
+</helmet>
+<div style="min-height: 1000px; display: flex; flex-wrap: wrap; background: #F6F7F9; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1F2328">
+<nav aria-label="Menú principal" style="flex: 1 1 220px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 12px 16px"><svg width="36" height="36" viewBox="0 0 120 120" role="img" aria-label="biziadin+" style="flex-shrink: 0"><g style="stroke: #FFFFFF; stroke-width: 4"><circle cx="60" cy="30" r="22" fill="#3B9C4A"></circle><circle cx="88.53" cy="50.73" r="22" fill="#F2A900"></circle><circle cx="77.63" cy="84.27" r="22" fill="#E4572E"></circle><circle cx="42.37" cy="84.27" r="22" fill="#1D4ED8"></circle><circle cx="31.47" cy="50.73" r="22" fill="#17A398"></circle></g><circle cx="60" cy="60" r="12" fill="#FFFFFF"></circle><path d="M60 53 V67 M53 60 H67" style="stroke: #17A398; stroke-width: 6; stroke-linecap: round"></path></svg><span aria-hidden="true" style="font-family: 'Lexend', system-ui, sans-serif; font-size: 22px; line-height: 26px; font-weight: 700; letter-spacing: -0.01em"><span style="color: #1F2328">bizi</span><span style="color: #17A398">adin+</span></span></div>
+<a class="nav" href="P01-Dashboard.dc.html">Mis personas</a>
+<a class="nav" href="P04-Campanas.dc.html">Campañas</a>
+<a class="nav" href="P05-PlanIntervencion.dc.html">Planes de intervención</a>
+<a class="nav" href="P09-Recursos.dc.html">Recursos</a>
+<a class="nav" href="P06-Centro.dc.html">Centro y estancias</a>
+<a class="nav nav-on" href="P07-Catalogo.dc.html">Catálogo (admin)</a>
+<div style="margin-top: 24px; padding: 12px; border-top: 1px solid #EAEEF2; font-size: 13px; line-height: 18px; color: #57606A; display: flex; flex-direction: column; gap: 8px"><div>Rol: Administrador</div><div style="display: flex; align-items: center; gap: 8px"><label for="idioma" style="font-weight: 700; color: #1F2328">Idioma</label><select id="idioma" style="flex: 1; min-width: 0; height: 36px; padding: 0 8px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit; font-size: 13px; background: #FFFFFF; color: #1F2328"><option selected="">Castellano</option><option>Euskera</option></select></div></div>
+<a class="nav" href="P00-AccesoAdituak.dc.html">Salir</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<div><h1 style="margin: 0; font-size: 28px; line-height: 34px">Catálogo</h1><div style="font-size: 14px; color: #57606A; margin-top: 4px">Qué mide BIZIADIN+ y qué pasa con cada resultado. El contenido lo definen el Centro Líder y el Centro Colaborador 1; aquí se carga y se ajusta.</div></div>
+<div role="tablist" aria-label="Partes del catálogo" style="display: flex; flex-wrap: wrap; border-bottom: 1px solid #D0D7DE">
+<button type="button" role="tab" class="tab" aria-selected="{{t0.sel}}" onClick="{{t0.pick}}" style="color: {{t0.color}}; border-bottom-color: {{t0.linea}}">Variables</button>
+<button type="button" role="tab" class="tab" aria-selected="{{t1.sel}}" onClick="{{t1.pick}}" style="color: {{t1.color}}; border-bottom-color: {{t1.linea}}">Recomendaciones</button>
+<button type="button" role="tab" class="tab" aria-selected="{{t2.sel}}" onClick="{{t2.pick}}" style="color: {{t2.color}}; border-bottom-color: {{t2.linea}}">Neuroarquitectura</button>
+</div>
+<sc-if value="{{t0.on}}" hint-placeholder-val="{{ true }}">
+<nav aria-label="Ruta" style="font-size: 14px; color: #57606A">Catálogo › Física › <b style="color: #1F2328">Dolor</b></nav>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<section aria-label="Árbol del catálogo" class="card" style="flex: 1 1 260px; padding: 16px 20px">
+<div style="font-size: 12px; color: #57606A; margin-bottom: 4px">Dimensión → Variable → Actividad</div>
+<div class="t1">Física</div>
+<div class="t2">Dolor</div>
+<div class="t3" style="padding: 6px 8px 6px 32px; border-radius: 6px; background: #D5F0EA; font-weight: 700; color: #0B5F54">Pregunta: ¿te duele algo hoy?</div>
+<div class="t3" style="padding: 6px 8px 6px 32px">Pregunta: ¿has dormido mal por el dolor?</div>
+<button type="button" class="t3" style="padding: 6px 8px 6px 32px; display: block; width: 100%; text-align: left; border: 0; background: none; font-family: inherit; font-weight: 700; color: #0F7A6C; cursor: pointer">+ Añadir actividad</button>
+<div class="t2">Caídas</div>
+<div class="t2">Marcha</div>
+<button type="button" class="t2" style="display: block; width: 100%; text-align: left; border: 0; background: none; font-family: inherit; font-weight: 700; color: #0F7A6C; cursor: pointer">+ Añadir variable</button>
+<div class="t1">Cognitiva</div>
+<div class="t1">Emocional</div>
+<div class="t1">Social</div>
+<div class="t1">Ambiental</div>
+<a href="P08-Mecanicas.dc.html" style="display: block; margin-top: 12px; font-size: 14px; font-weight: 700">Ver biblioteca de mecánicas →</a>
+</section>
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<form aria-label="Editar actividad" style="margin: 0; padding: 20px; border-radius: 12px; background: #FFFFFF; border: 2px solid #0F7A6C; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<div style="grid-column: 1 / -1"><h2 style="margin: 0; font-size: 17px">Actividad · Pregunta: ¿te duele algo hoy?</h2><div style="font-size: 13px; color: #57606A; margin-top: 4px">Variable «Dolor» · 1 de 2 actividades. Al elegir otra mecánica, los campos cambian (ver la biblioteca de mecánicas).</div></div>
+<div class="fld"><label for="mc">Mecánica</label><select id="mc" class="inp"><option selected="">Pregunta</option><option>Microtarea cognitiva</option><option>Mi gente</option><option>Mi espacio</option><option>Observación profesional</option></select></div>
+<div class="fld"><label for="qn">Quién responde</label><select id="qn" class="inp"><option>Persona usuaria (o Asistido)</option><option>Solo profesional</option></select></div>
+<div class="fld" style="grid-column: 1 / -1"><label for="tx">Texto en lectura fácil</label><input id="tx" class="inp" value="¿Te duele algo hoy?"></div>
+<div class="fld"><label for="pc">Pictograma</label><input id="pc" class="inp" type="file"></div>
+<div class="fld"><label for="pt">Puntuación de respuestas</label><input id="pt" class="inp" value="No = 0 · Un poco = 1 · Bastante = 2 · Mucho = 3"></div>
+</form>
+<section class="card" style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px"><h2 style="margin: 0; font-size: 17px">Umbrales de la variable «Dolor»</h2></div>
+<table class="tbl"><thead><tr><th>Nivel</th><th>Puntuación</th><th>Lo ve la persona (Lagun)</th><th>Lo ve la profesional (Adituak)</th></tr></thead><tbody><tr><td><span class="sem s-bajo">Bajo</span></td><td>0 – 1</td><td>Recurso: «Estiramientos suaves» (vídeo)</td><td>—</td></tr><tr><td><span class="sem s-medio">Medio</span></td><td>2</td><td>Recurso: «Cuéntaselo a tu educadora» (pictograma)</td><td>Recomendación: revisar el dolor en la próxima sesión</td></tr><tr><td><span class="sem s-alto">Alto</span></td><td>3</td><td><a href="P09-Recursos.dc.html" style="font-weight: 700; text-decoration: none">+ Añadir recurso de la biblioteca</a></td><td><b>Alerta</b> en Mis personas + recomendación: valoración por fisioterapia</td></tr></tbody></table>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px"><b>Tendencia:</b> pasa a <span class="sem s-alto">Alto</span> si sale Medio en <input class="mini" value="2" aria-label="Número de sesiones"> de las últimas <input class="mini" value="3" aria-label="Sesiones que se miran"> sesiones.</div>
+<div style="display: flex; justify-content: flex-end; gap: 10px"><button type="button" class="btn">Guardar</button></div>
+</section>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{t1.on}}" hint-placeholder-val="{{ false }}">
+<section class="card" style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 10px"><div><h2 style="margin: 0; font-size: 17px">Reglas de recomendación</h2><div style="font-size: 14px; color: #424A53; margin-top: 4px">Variable + nivel de riesgo → recomendación. Generan las propuestas del plan de intervención (P05); la profesional las añade, las adapta o escribe una propia.</div></div><div style="display: flex; gap: 8px"><button type="button" class="btn">+ Nueva regla</button></div></div>
+<table class="tbl"><thead><tr><th>Variable</th><th>Nivel</th><th>Recomendación</th></tr></thead><tbody><tr><td>Soledad no deseada</td><td><span class="sem s-alto">Alto</span></td><td>Participar en una dinámica grupal semanal en la comunidad</td></tr><tr><td>Soledad no deseada</td><td><span class="sem s-medio">Medio</span></td><td>Contacto quincenal con familia o amistades</td></tr><tr><td>Red de apoyo</td><td><span class="sem s-alto">Alto</span></td><td>Identificar una persona de referencia fuera del centro</td></tr><tr><td>Memoria</td><td><span class="sem s-medio">Medio</span></td><td>Estimulación cognitiva 2 veces por semana</td></tr><tr><td>Dolor</td><td><span class="sem s-alto">Alto</span></td><td>Valoración por fisioterapia</td></tr></tbody></table>
+<div class="who">Rellena: Centro Colaborador 1 (acción 4.6)</div>
+</section>
+</sc-if>
+<sc-if value="{{t2.on}}" hint-placeholder-val="{{ false }}">
+<section class="card" style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 10px"><div><h2 style="margin: 0; font-size: 17px">Criterios de neuroarquitectura</h2><div style="font-size: 14px; color: #424A53; margin-top: 4px">Se usan en la revisión técnica de cada estancia (P06). Si un criterio sale «No», se propone su mejora. Se muestran 4 de 18.</div></div><div style="display: flex; gap: 8px"><button type="button" class="btn">+ Nuevo criterio</button></div></div>
+<table class="tbl"><thead><tr><th>Criterio</th><th>Espacio</th><th>Mejora si sale «No»</th></tr></thead><tbody><tr><td>Señalética con pictogramas en la entrada</td><td>Interior</td><td>Colocar pictogramas en puertas y pasillos</td></tr><tr><td>Iluminación regulable, sin deslumbramientos</td><td>Interior</td><td>Cortinas o estores y luz regulable</td></tr><tr><td>Control del ruido (materiales absorbentes)</td><td>Interior</td><td>Paneles absorbentes y fieltro en las patas de las sillas</td></tr><tr><td>Zona tranquila disponible y señalizada</td><td>Interior / exterior</td><td>Habilitar y señalizar un rincón de calma</td></tr></tbody></table>
+<div class="who">Rellena: Centro Líder (guía, acción 4.8) · La herramienta de medición es de Centro Colaborador 2 (acción 4.9)</div>
+</section>
+</sc-if>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1000}}'>
+class Component extends DCLogic {
+renderVals() {
+const s = this.state && this.state.tab !== undefined ? this.state.tab : 0;
+const v = {};
+[0, 1, 2].forEach(i => { v['t' + i] = { on: i === s, sel: i === s ? 'true' : 'false', color: i === s ? '#0B5F54' : '#57606A', linea: i === s ? '#0F7A6C' : 'transparent', pick: () => this.setState({ tab: i }) }; });
+return v;
+}
+}
+</script>
+</body>
+</html>

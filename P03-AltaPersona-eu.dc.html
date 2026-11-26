@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="eu">
+<head>
+<meta charset="utf-8">
+<title>P03 · Pertsona erabiltzailearen alta</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0F7A6C}a:hover{color:#0B5F54}
+.nav{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:#1F2328;text-decoration:none;font-size:15px}
+.nav:hover{background:#EEF1F4;color:#1F2328}
+.nav-on{background:#D5F0EA;color:#0B5F54;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:#0F7A6C;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border:none;font-family:inherit}
+.btn:hover{background:#0B5F54;color:#FFFFFF}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:#FFFFFF;color:#1F2328;font-size:15px;font-weight:700;text-decoration:none;border:1px solid #8C959F;font-family:inherit}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label,.lbl{font-size:13px;font-weight:700}
+.inp{height:42px;box-sizing:border-box;padding:0 12px;border:1px solid #8C959F;border-radius:8px;font-family:inherit;font-size:14px;background:#FFFFFF;color:#1F2328}
+.chk{display:flex;align-items:center;gap:8px;font-size:14px;min-height:32px}
+.hint{font-size:12px;color:#57606A}
+input[type=radio],input[type=checkbox]{accent-color:#0F7A6C;width:18px;height:18px}
+</style>
+</helmet>
+<div style="min-height: 860px; display: flex; flex-wrap: wrap; background: #F6F7F9; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1F2328">
+<nav aria-label="Menu nagusia" style="flex: 1 1 220px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 12px 16px"><svg width="36" height="36" viewBox="0 0 120 120" role="img" aria-label="biziadin+" style="flex-shrink: 0"><g style="stroke: #FFFFFF; stroke-width: 4"><circle cx="60" cy="30" r="22" fill="#3B9C4A"></circle><circle cx="88.53" cy="50.73" r="22" fill="#F2A900"></circle><circle cx="77.63" cy="84.27" r="22" fill="#E4572E"></circle><circle cx="42.37" cy="84.27" r="22" fill="#1D4ED8"></circle><circle cx="31.47" cy="50.73" r="22" fill="#17A398"></circle></g><circle cx="60" cy="60" r="12" fill="#FFFFFF"></circle><path d="M60 53 V67 M53 60 H67" style="stroke: #17A398; stroke-width: 6; stroke-linecap: round"></path></svg><span aria-hidden="true" style="font-family: 'Lexend', system-ui, sans-serif; font-size: 22px; line-height: 26px; font-weight: 700; letter-spacing: -0.01em"><span style="color: #1F2328">bizi</span><span style="color: #17A398">adin+</span></span></div>
+<a class="nav nav-on" href="P01-Dashboard-eu.dc.html">Nire pertsonak</a>
+<a class="nav" href="P04-Campanas-eu.dc.html">Kanpainak</a>
+<a class="nav" href="P05-PlanIntervencion-eu.dc.html">Esku-hartze planak</a>
+<a class="nav" href="P09-Recursos-eu.dc.html">Baliabideak</a>
+<a class="nav" href="P06-Centro-eu.dc.html">Zentroa eta gelak</a>
+<a class="nav" href="P07-Catalogo-eu.dc.html">Katalogoa (admin)</a>
+<div style="margin-top: 24px; padding: 12px; border-top: 1px solid #EAEEF2; font-size: 13px; line-height: 18px; color: #57606A; display: flex; flex-direction: column; gap: 8px"><div>Itziar Etxeberria · Hezitzailea<br>[Adibide-zentroa]</div><div style="display: flex; align-items: center; gap: 8px"><label for="idioma" style="font-weight: 700; color: #1F2328">Hizkuntza</label><select id="idioma" style="flex: 1; min-width: 0; height: 36px; padding: 0 8px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit; font-size: 13px; background: #FFFFFF; color: #1F2328"><option>Gaztelania</option><option selected="">Euskara</option></select></div></div>
+<a class="nav" href="P00-AccesoAdituak-eu.dc.html">Irten</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<nav aria-label="Ibilbidea" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px; padding: 8px 12px; border-radius: 8px; background: #EEF8F5; align-self: flex-start"><a href="P01-Dashboard-eu.dc.html" style="color: #0F7A6C; text-decoration: none; font-weight: 700">Nire pertsonak</a><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: #8C959F; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M9 5l7 7-7 7"></path></svg><span aria-current="page" style="color: #424A53">Alta eman</span></nav>
+<h1 style="margin: 0; font-size: 28px; line-height: 34px">Pertsona erabiltzaile bati alta eman</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<form style="flex: 999 1 520px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 18px">
+<section style="padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<h2 style="grid-column: 1 / -1; margin: 0; font-size: 17px">Datu pertsonalak</h2>
+<div class="fld"><label for="n">Izena</label><input id="n" class="inp" value="Ane"></div>
+<div class="fld"><label for="a">Abizenak</label><input id="a" class="inp" value="G."></div>
+<div class="fld"><label for="f">Jaioteguna</label><input id="f" class="inp" value="03/02/1972"></div>
+<div class="fld"><label for="s">Sexua</label><select id="s" class="inp"><option>Emakumea</option><option>Gizona</option><option>Beste bat / nahiago du ez esan</option></select><span class="hint">Genero-ikuspegiarekin aztertzeko beharrezkoa.</span></div>
+<div class="fld" style="grid-column: 1 / -1"><label for="e">Sarbide-emaila</label><input id="e" class="inp" type="email" value="ane@correo.eus"><span class="hint">Erabilera bakarreko esteka bat jasoko du bere pasahitza sortzeko.</span></div>
+</section>
+<section style="padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<h2 style="grid-column: 1 / -1; margin: 0; font-size: 17px">Profila eta laguntza</h2>
+<div class="fld"><label for="c">Zentroa</label><select id="c" class="inp"><option>[Adibide-zentroa]</option></select><span class="hint">Zentro aktibo bat pertsona bakoitzeko (lekualdatzeen historiarekin).</span></div>
+<div class="fld"><label for="r">Profesional erreferentea</label><select id="r" class="inp"><option>Itziar Etxeberria</option></select></div>
+<fieldset style="grid-column: 1 / -1; margin: 0; padding: 0; border: none; display: flex; flex-direction: column; gap: 4px"><legend class="lbl" style="margin-bottom: 6px">Profila (bat baino gehiago izan daitezke)</legend>
+<label class="chk"><input type="checkbox" checked=""> Adimen-desgaitasuna</label>
+<label class="chk"><input type="checkbox"> Autismoaren espektroko nahasmendua</label>
+<label class="chk"><input type="checkbox"> Buru-osasuneko arazoak</label>
+</fieldset>
+<fieldset style="grid-column: 1 / -1; margin: 0; padding: 0; border: none; display: flex; flex-direction: column; gap: 4px"><legend class="lbl" style="margin-bottom: 6px">Erantzuteko autonomia-maila</legend>
+<label class="chk"><input type="radio" name="au" checked=""> Bakarrik erantzuten du</label>
+<label class="chk"><input type="radio" name="au"> Beti Lagundutako moduan</label>
+<span class="hint">Lagun-en zein botoi ikusiko duen erabakitzen du: «Hasi» edo «Laguntzarekin hasi».</span>
+</fieldset>
+<div class="fld"><label for="lg">Lagun-en hizkuntza</label><select id="lg" class="inp"><option selected="">Euskara</option><option>Gaztelania</option></select><span class="hint">Lagun hizkuntza honetan irekitzen da. Pertsonak alda dezake irten eta berriro sartzean.</span></div>
+</section>
+<section style="padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 17px">Baimena</h2>
+<label class="chk" style="align-items: flex-start; line-height: 20px"><input type="checkbox" style="margin-top: 1px"> Adierazten dut pertsonak (edo bere laguntza-irudiak) baimen informatua sinatu duela eta erakundean artxibatuta dagoela.</label>
+</section>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end">
+<a class="btn2" href="P01-Dashboard-eu.dc.html">Utzi</a>
+<a class="btn" href="P02-FichaPersona-eu.dc.html">Alta eman eta gonbidapena bidali</a>
+</div>
+</form>
+<aside style="flex: 1 1 260px; padding: 18px; border-radius: 12px; background: #FFFFFF; border: 1px dashed #8C959F; font-size: 14px; line-height: 21px; color: #424A53">
+<b>Zer gertatzen da gordetzean</b><br>
+1. Pertsona zentroan sortzen da, Itziar erreferente dela.<br>
+2. Gonbidapen-emaila bidaltzen da → U02 Pasahitza sortu.<br>
+3. "Hasierako ebaluazio integrala" kanpaina eslei dakioke jada (P04).</aside>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":860}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>P02 · Ficha de persona usuaria</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0F7A6C}a:hover{color:#0B5F54}
+.nav{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:#1F2328;text-decoration:none;font-size:15px}
+.nav:hover{background:#EEF1F4;color:#1F2328}
+.nav-on{background:#D5F0EA;color:#0B5F54;font-weight:700}
+.sem{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:12px;font-size:13px;font-weight:700;white-space:nowrap}
+.sem::before{content:"";width:8px;height:8px;border-radius:4px;background:currentColor}
+.s-bajo{background:#DCFCE7;color:#166534}.s-medio{background:#FEF3C7;color:#854D0E}.s-alto{background:#FEE2E2;color:#991B1B}.s-na{background:#EEF1F4;color:#57606A}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:#0F7A6C;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border:none;font-family:inherit}
+.btn:hover{background:#0B5F54;color:#FFFFFF}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:#FFFFFF;color:#1F2328;font-size:15px;font-weight:700;text-decoration:none;border:1px solid #8C959F;font-family:inherit}
+.btn2:hover{background:#F6F8FA;color:#1F2328}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12px;color:#57606A;font-weight:700;padding:10px 12px;border-bottom:1px solid #D0D7DE;white-space:nowrap}
+.tbl td{padding:12px;border-bottom:1px solid #EAEEF2;white-space:nowrap}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{font-size:13px;font-weight:700}
+.inp{height:42px;box-sizing:border-box;padding:0 12px;border:1px solid #8C959F;border-radius:8px;font-family:inherit;font-size:14px;background:#FFFFFF;color:#1F2328}
+.var{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:6px 0;border-top:1px solid #EAEEF2}
+</style>
+</helmet>
+<div style="min-height: 860px; display: flex; flex-wrap: wrap; background: #F6F7F9; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1F2328">
+<nav aria-label="Menú principal" style="flex: 1 1 220px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 12px 16px"><svg width="36" height="36" viewBox="0 0 120 120" role="img" aria-label="biziadin+" style="flex-shrink: 0"><g style="stroke: #FFFFFF; stroke-width: 4"><circle cx="60" cy="30" r="22" fill="#3B9C4A"></circle><circle cx="88.53" cy="50.73" r="22" fill="#F2A900"></circle><circle cx="77.63" cy="84.27" r="22" fill="#E4572E"></circle><circle cx="42.37" cy="84.27" r="22" fill="#1D4ED8"></circle><circle cx="31.47" cy="50.73" r="22" fill="#17A398"></circle></g><circle cx="60" cy="60" r="12" fill="#FFFFFF"></circle><path d="M60 53 V67 M53 60 H67" style="stroke: #17A398; stroke-width: 6; stroke-linecap: round"></path></svg><span aria-hidden="true" style="font-family: 'Lexend', system-ui, sans-serif; font-size: 22px; line-height: 26px; font-weight: 700; letter-spacing: -0.01em"><span style="color: #1F2328">bizi</span><span style="color: #17A398">adin+</span></span></div>
+<a class="nav nav-on" href="P01-Dashboard.dc.html">Mis personas</a>
+<a class="nav" href="P04-Campanas.dc.html">Campañas</a>
+<a class="nav" href="P05-PlanIntervencion.dc.html">Planes de intervención</a>
+<a class="nav" href="P09-Recursos.dc.html">Recursos</a>
+<a class="nav" href="P06-Centro.dc.html">Centro y estancias</a>
+<a class="nav" href="P07-Catalogo.dc.html">Catálogo (admin)</a>
+<div style="margin-top: 24px; padding: 12px; border-top: 1px solid #EAEEF2; font-size: 13px; line-height: 18px; color: #57606A; display: flex; flex-direction: column; gap: 8px"><div>Itziar Etxeberria · Educadora<br>[Centro de ejemplo]</div><div style="display: flex; align-items: center; gap: 8px"><label for="idioma" style="font-weight: 700; color: #1F2328">Idioma</label><select id="idioma" style="flex: 1; min-width: 0; height: 36px; padding: 0 8px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit; font-size: 13px; background: #FFFFFF; color: #1F2328"><option selected="">Castellano</option><option>Euskera</option></select></div></div>
+<a class="nav" href="P00-AccesoAdituak.dc.html">Salir</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 22px">
+<nav aria-label="Ruta" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px; padding: 8px 12px; border-radius: 8px; background: #EEF8F5; align-self: flex-start"><a href="P01-Dashboard.dc.html" style="color: #0F7A6C; text-decoration: none; font-weight: 700">Mis personas</a><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: #8C959F; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M9 5l7 7-7 7"></path></svg><span aria-current="page" style="color: #424A53">Ane G.</span></nav>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 16px">
+<div style="display: flex; gap: 16px; align-items: center">
+<div style="width: 64px; height: 64px; border-radius: 32px; background: #D5F0EA; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700; color: #0B5F54">A</div>
+<div>
+<h1 style="margin: 0; font-size: 28px; line-height: 34px">Ane G.</h1>
+<div style="font-size: 14px; color: #57606A; margin-top: 4px">54 años · Mujer · Discapacidad intelectual · Responde: sola · Referente: Itziar E.</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a class="btn2" href="P03-AltaPersona.dc.html">Editar datos</a>
+<a class="btn2" href="P05-PlanIntervencion.dc.html">Plan de intervención</a>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
+<div style="padding: 16px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE"><div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px"><b>Física</b><span class="sem s-bajo">Bajo</span></div><div class="var"><span>Dolor</span><span>Bajo</span></div><div class="var"><span>Caídas (último mes)</span><span>0</span></div><div class="var"><span>Levantarse 5 veces</span><span>14 s</span></div></div>
+<div style="padding: 16px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE"><div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px"><b>Cognitiva</b><span class="sem s-medio">Medio</span></div><div class="var"><span>Memoria</span><span>Medio</span></div><div class="var"><span>Orientación</span><span>Bajo</span></div></div>
+<div style="padding: 16px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE"><div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px"><b>Emocional</b><span class="sem s-bajo">Bajo</span></div><div class="var"><span>Estado de ánimo</span><span>Bajo</span></div><div class="var"><span>Sueño</span><span>Bajo</span></div></div>
+<div style="padding: 16px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE"><div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px"><b>Ambiental</b><span class="sem s-medio">Medio</span></div><div class="var"><span>Confort (Mi espacio)</span><span>Medio</span></div><div class="var"><span>Checklist del centro</span><span>12/18</span></div></div>
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 8px; text-align: center"><svg width="88" height="88" viewBox="0 0 120 120" role="img" aria-label="Logotipo de biziadin+"><g style="stroke: #FFFFFF; stroke-width: 3"><circle cx="60" cy="30" r="22" fill="#3B9C4A"></circle><circle cx="88.53" cy="50.73" r="22" fill="#F2A900"></circle><circle cx="77.63" cy="84.27" r="22" fill="#E4572E"></circle><circle cx="42.37" cy="84.27" r="22" fill="#1D4ED8"></circle><circle cx="31.47" cy="50.73" r="22" fill="#17A398"></circle></g><circle cx="60" cy="60" r="12" fill="#FFFFFF"></circle><path d="M60 54 V66 M54 60 H66" style="stroke: #17A398; stroke-width: 4.5; stroke-linecap: round"></path></svg><div style="display: flex; align-items: center; gap: 8px; white-space: nowrap"><span style="font-size: 15px; font-weight: 700">Riesgo global</span><span class="sem s-medio">Medio</span></div></div>
+<div style="padding: 16px; border-radius: 12px; background: #FFFFFF; border: 2px solid #F3B4B4"><div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px"><b>Social</b><span class="sem s-alto">Alto</span></div><div class="var"><span>Red de apoyo</span><span>3 personas</span></div><div class="var"><span>Participación</span><span>Baja</span></div><div class="var"><span>Soledad no deseada</span><span>Alto</span></div></div>
+</div>
+<section id="datos-equipo" style="padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px"><h2 style="margin: 0; font-size: 18px">Observación profesional</h2><span style="font-size: 13px; color: #57606A">Último registro: 12/11/2026 · Itziar E.</span></div>
+<div style="font-size: 13px; color: #57606A">Datos que Ane no puede aportar en Lagun. El resto llega solo desde sus actividades.</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
+<div class="fld"><label for="d1">Levantarse de la silla 5 veces (s)</label><input id="d1" class="inp" value="14,2"></div>
+<div class="fld"><label for="d2">Marcha de 4 metros (s)</label><input id="d2" class="inp" placeholder="Sin medir"></div>
+<div class="fld"><label for="d3">Caídas en el último mes</label><select id="d3" class="inp"><option>0</option><option>1</option><option>2 o más</option></select></div>
+<div class="fld"><label for="d4">Medicamentos diarios</label><input id="d4" class="inp" value="4"></div>
+<div class="fld"><label for="d5">Dificultad para tragar</label><select id="d5" class="inp"><option>No</option><option>Sí</option></select></div>
+<div class="fld"><label for="d6">Pérdida de peso (últimos 3 meses)</label><select id="d6" class="inp"><option>No</option><option>Sí, menos de 3 kg</option><option>Sí, 3 kg o más</option></select></div>
+</div>
+<div style="display: flex; justify-content: flex-end"><button type="button" class="btn">Actualizar</button></div>
+</section>
+<section style="padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px"><h2 style="margin: 0; font-size: 18px">Evolución</h2><div style="display: flex; gap: 8px; align-items: center"><label for="rg" style="font-size: 13px; font-weight: 700">Periodo</label><select id="rg" style="height: 40px; padding: 0 10px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit"><option>Últimas 12 semanas</option><option>Desde el alta</option></select></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><sc-for list="{{leyenda}}" as="l" hint-placeholder-count="5"><button type="button" onClick="{{l.pick}}" aria-pressed="{{l.pressed}}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 12px; border-radius: 18px; border: 1px solid #D0D7DE; background: {{l.fondo}}; font-family: inherit; font-size: 13px; font-weight: 700; color: #1F2328; opacity: {{l.op}}"><span style="width: 14px; height: 4px; border-radius: 2px; background: {{l.color}}"></span>{{l.nombre}}</button></sc-for></div>
+<svg width="100%" height="230" viewBox="0 0 820 230" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Evolución del riesgo de Ane por dimensión en las últimas 12 semanas: social sube a riesgo alto, cognitiva sube dentro de medio, el resto estable"><rect x="56" y="14.0" width="744" height="61.2" fill="#FEE2E2" opacity="0.55"></rect><rect x="56" y="75.2" width="744" height="59.39999999999999" fill="#FEF3C7" opacity="0.55"></rect><rect x="56" y="134.6" width="744" height="59.400000000000006" fill="#DCFCE7" opacity="0.55"></rect><text x="48" y="48.6" text-anchor="end" font-size="12" fill="#991B1B">Alto</text><text x="48" y="108.0" text-anchor="end" font-size="12" fill="#854D0E">Medio</text><text x="48" y="168.3" text-anchor="end" font-size="12" fill="#166534">Bajo</text><text x="56.0" y="212" text-anchor="middle" font-size="12" fill="#57606A">31/08</text><text x="191.3" y="212" text-anchor="middle" font-size="12" fill="#57606A">14/09</text><text x="326.5" y="212" text-anchor="middle" font-size="12" fill="#57606A">28/09</text><text x="461.8" y="212" text-anchor="middle" font-size="12" fill="#57606A">12/10</text><text x="597.1" y="212" text-anchor="middle" font-size="12" fill="#57606A">26/10</text><text x="732.4" y="212" text-anchor="middle" font-size="12" fill="#57606A">09/11</text><text x="800.0" y="212" text-anchor="middle" font-size="12" fill="#57606A">16/11</text><line x1="56.0" y1="14" x2="56.0" y2="194" stroke="#424A53" stroke-width="1.5" stroke-dasharray="4 4"></line><text x="62.0" y="26" font-size="12" fill="#424A53">Evaluación inicial</text><line x1="800.0" y1="14" x2="800.0" y2="194" stroke="#0F7A6C" stroke-width="1.5" stroke-dasharray="4 4"></line><text x="794.0" y="26" text-anchor="end" font-size="12" fill="#0B5F54">Plan aplicado</text><sc-if value="{{s.fis.on}}" hint-placeholder-val="{{ true }}"><polyline points="{{s.fis.pts}}" fill="none" stroke="{{s.fis.color}}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"></polyline><circle cx="{{s.fis.lx}}" cy="{{s.fis.ly}}" r="4.5" fill="{{s.fis.color}}"></circle></sc-if><sc-if value="{{s.cog.on}}" hint-placeholder-val="{{ true }}"><polyline points="{{s.cog.pts}}" fill="none" stroke="{{s.cog.color}}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"></polyline><circle cx="{{s.cog.lx}}" cy="{{s.cog.ly}}" r="4.5" fill="{{s.cog.color}}"></circle></sc-if><sc-if value="{{s.emo.on}}" hint-placeholder-val="{{ true }}"><polyline points="{{s.emo.pts}}" fill="none" stroke="{{s.emo.color}}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"></polyline><circle cx="{{s.emo.lx}}" cy="{{s.emo.ly}}" r="4.5" fill="{{s.emo.color}}"></circle></sc-if><sc-if value="{{s.soc.on}}" hint-placeholder-val="{{ true }}"><polyline points="{{s.soc.pts}}" fill="none" stroke="{{s.soc.color}}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"></polyline><circle cx="{{s.soc.lx}}" cy="{{s.soc.ly}}" r="4.5" fill="{{s.soc.color}}"></circle></sc-if><sc-if value="{{s.amb.on}}" hint-placeholder-val="{{ true }}"><polyline points="{{s.amb.pts}}" fill="none" stroke="{{s.amb.color}}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"></polyline><circle cx="{{s.amb.lx}}" cy="{{s.amb.ly}}" r="4.5" fill="{{s.amb.color}}"></circle></sc-if></svg>
+</section>
+<section style="padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-size: 18px">Historial de sesiones</h2>
+<div style="overflow-x: auto"><table class="tbl"><thead><tr><th>Fecha</th><th>Campaña</th><th>Actividades</th><th>Cómo</th></tr></thead><tbody>
+<tr><td>15/11/2026</td><td>Seguimiento emocional y social</td><td>2 de 2</td><td>Sola</td></tr>
+<tr><td>12/11/2026</td><td>Seguimiento físico</td><td>2 de 2</td><td>Con ayuda de Itziar E.</td></tr>
+<tr><td>08/11/2026</td><td>Seguimiento emocional y social</td><td>1 de 2</td><td>Sola</td></tr>
+</tbody></table></div>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":860}}'>
+class Component extends DCLogic {
+renderVals() {
+const D = [
+{ k: 'fis', nombre: 'Física', color: '#3B9C4A', v: [2.5,2.4,2.6,2.2,2.3,2.0,2.1,2.4,2.2,2.0,1.9,2.0] },
+{ k: 'cog', nombre: 'Cognitiva', color: '#1D4ED8', v: [4.0,4.1,4.3,4.2,4.6,4.8,4.7,5.0,5.1,5.3,5.2,5.4] },
+{ k: 'emo', nombre: 'Emocional', color: '#C98A00', v: [3.0,2.8,3.2,3.5,3.1,2.9,2.7,2.6,2.8,2.5,2.4,2.6] },
+{ k: 'soc', nombre: 'Social', color: '#E4572E', v: [5.2,5.5,5.8,6.0,6.4,6.7,7.0,7.2,7.4,7.6,7.5,7.7] },
+{ k: 'amb', nombre: 'Ambiental', color: '#17A398', v: [5.0,5.0,4.8,4.9,5.1,5.0,5.2,5.1,4.9,5.0,5.1,5.0] }
+];
+const off = (this.state && this.state.off) || {};
+const X = (i) => 56 + i * (744 / 11), Y = (v) => 194 - v * 18;
+const s = {};
+D.forEach((d) => {
+s[d.k] = { on: !off[d.k], color: d.color, pts: d.v.map((v, i) => X(i).toFixed(1) + ',' + Y(v).toFixed(1)).join(' '), lx: X(11).toFixed(1), ly: Y(d.v[11]).toFixed(1) };
+});
+const leyenda = D.map((d) => ({ nombre: d.nombre, color: d.color, pressed: off[d.k] ? 'false' : 'true', op: off[d.k] ? '0.45' : '1', fondo: off[d.k] ? '#FFFFFF' : '#F6F8FA', pick: () => this.setState({ off: { ...off, [d.k]: !off[d.k] } }) }));
+return { s, leyenda };
+}
+}
+</script>
+</body>
+</html>

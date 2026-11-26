@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="eu">
+<head>
+<meta charset="utf-8">
+<title>P05 · Esku-hartze plana</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0F7A6C}a:hover{color:#0B5F54}
+.nav{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:#1F2328;text-decoration:none;font-size:15px}
+.nav:hover{background:#EEF1F4;color:#1F2328}
+.nav-on{background:#D5F0EA;color:#0B5F54;font-weight:700}
+.sem{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:12px;font-size:13px;font-weight:700;white-space:nowrap}
+.sem::before{content:"";width:8px;height:8px;border-radius:4px;background:currentColor}
+.s-bajo{background:#DCFCE7;color:#166534}.s-medio{background:#FEF3C7;color:#854D0E}.s-alto{background:#FEE2E2;color:#991B1B}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:#0F7A6C;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border:none;font-family:inherit}
+.btn:hover{background:#0B5F54;color:#FFFFFF}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 14px;border-radius:8px;background:#FFFFFF;color:#1F2328;font-size:14px;font-weight:700;text-decoration:none;border:1px solid #8C959F;font-family:inherit}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{font-size:13px;font-weight:700}
+.inp{height:42px;box-sizing:border-box;padding:0 12px;border:1px solid #8C959F;border-radius:8px;font-family:inherit;font-size:14px;background:#FFFFFF;color:#1F2328}
+.rec{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #EAEEF2;font-size:14px}
+.obj{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:8px;background:#F6F8FA;font-size:14px;line-height:20px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12px;color:#57606A;font-weight:700;padding:10px 12px;border-bottom:1px solid #D0D7DE;white-space:nowrap}
+.tbl td{padding:12px;border-bottom:1px solid #EAEEF2;white-space:nowrap}
+.sem2{display:inline-block;padding:3px 10px;border-radius:12px;font-size:13px;font-weight:700;white-space:nowrap}
+</style>
+</helmet>
+<div style="min-height: 860px; display: flex; flex-wrap: wrap; background: #F6F7F9; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1F2328">
+<nav aria-label="Menu nagusia" style="flex: 1 1 220px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 12px 16px"><svg width="36" height="36" viewBox="0 0 120 120" role="img" aria-label="biziadin+" style="flex-shrink: 0"><g style="stroke: #FFFFFF; stroke-width: 4"><circle cx="60" cy="30" r="22" fill="#3B9C4A"></circle><circle cx="88.53" cy="50.73" r="22" fill="#F2A900"></circle><circle cx="77.63" cy="84.27" r="22" fill="#E4572E"></circle><circle cx="42.37" cy="84.27" r="22" fill="#1D4ED8"></circle><circle cx="31.47" cy="50.73" r="22" fill="#17A398"></circle></g><circle cx="60" cy="60" r="12" fill="#FFFFFF"></circle><path d="M60 53 V67 M53 60 H67" style="stroke: #17A398; stroke-width: 6; stroke-linecap: round"></path></svg><span aria-hidden="true" style="font-family: 'Lexend', system-ui, sans-serif; font-size: 22px; line-height: 26px; font-weight: 700; letter-spacing: -0.01em"><span style="color: #1F2328">bizi</span><span style="color: #17A398">adin+</span></span></div>
+<a class="nav" href="P01-Dashboard-eu.dc.html">Nire pertsonak</a>
+<a class="nav" href="P04-Campanas-eu.dc.html">Kanpainak</a>
+<a class="nav nav-on" href="P05-PlanIntervencion-eu.dc.html">Esku-hartze planak</a>
+<a class="nav" href="P09-Recursos-eu.dc.html">Baliabideak</a>
+<a class="nav" href="P06-Centro-eu.dc.html">Zentroa eta gelak</a>
+<a class="nav" href="P07-Catalogo-eu.dc.html">Katalogoa (admin)</a>
+<div style="margin-top: 24px; padding: 12px; border-top: 1px solid #EAEEF2; font-size: 13px; line-height: 18px; color: #57606A; display: flex; flex-direction: column; gap: 8px"><div>Itziar Etxeberria · Hezitzailea<br>[Adibide-zentroa]</div><div style="display: flex; align-items: center; gap: 8px"><label for="idioma" style="font-weight: 700; color: #1F2328">Hizkuntza</label><select id="idioma" style="flex: 1; min-width: 0; height: 36px; padding: 0 8px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit; font-size: 13px; background: #FFFFFF; color: #1F2328"><option>Gaztelania</option><option selected="">Euskara</option></select></div></div>
+<a class="nav" href="P00-AccesoAdituak-eu.dc.html">Irten</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px"><nav aria-label="Ibilbidea" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px; padding: 8px 12px; border-radius: 8px; background: #EEF8F5; align-self: flex-start"><a href="P01-Dashboard-eu.dc.html" style="color: #0F7A6C; text-decoration: none; font-weight: 700">Nire pertsonak</a><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: #8C959F; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M9 5l7 7-7 7"></path></svg><a href="P02-FichaPersona-eu.dc.html" style="color: #0F7A6C; text-decoration: none; font-weight: 700">Ane G.</a><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: #8C959F; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M9 5l7 7-7 7"></path></svg><span aria-current="page" style="color: #424A53">Esku-hartze plana</span></nav><div style="display: flex; align-items: center; gap: 8px"><label for="bp" style="font-size: 13px; font-weight: 700; white-space: nowrap">Honen plana ikusi:</label><div style="position: relative"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="position: absolute; left: 10px; top: 13px; fill: none; stroke: #57606A; stroke-width: 2.5; stroke-linecap: round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input id="bp" class="inp" type="search" list="personas" value="Ane G." style="width: 240px; padding-left: 32px"></div><datalist id="personas"><option value="Ane G."></option><option value="Iker R."></option><option value="Jon A."></option><option value="Leire M."></option><option value="Ainhoa P."></option></datalist></div></div>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div><h1 style="margin: 0; font-size: 28px; line-height: 34px">Esku-hartze plana · Ane G.</h1><div style="font-size: 14px; color: #57606A; margin-top: 4px">Zirriborroa · 2026/11/15eko ebaluazioan oinarritua</div></div>
+<div style="display: flex; gap: 10px"><button type="button" class="btn2">Esportatu PDFa</button><button type="button" class="btn">Gorde plana</button></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<section style="flex: 1 1 380px; min-width: 0; padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: flex; flex-direction: column">
+<h2 style="margin: 0 0 4px; font-size: 18px">Proposatutako gomendioak</h2>
+<div style="font-size: 13px; color: #57606A; margin-bottom: 6px">Aldagaiaren eta arrisku-mailaren arabera sortuak. Zuk erabakitzen duzu zein sartzen diren planean.</div>
+<div class="rec"><span class="sem s-alto">Altua</span><span style="flex: 1 1 200px"><b>Nahi gabeko bakardadea</b> · Komunitateko asteroko talde-dinamika batean parte hartu</span><span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; color: #0F7A6C; white-space: nowrap">Gehituta ✓<button type="button" aria-label="Kendu planetik" title="Kendu planetik" style="border: 0; background: none; padding: 4px; cursor: pointer; display: inline-flex; border-radius: 6px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: #57606A; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></span></div>
+<div class="rec"><span class="sem s-alto">Altua</span><span style="flex: 1 1 200px"><b>Laguntza-sarea</b> · Familiarekin edo lagunekin hamabostean behin programatutako harremana</span><button type="button" class="btn2">+ Gehitu</button></div>
+<div class="rec"><span class="sem s-medio">Ertaina</span><span style="flex: 1 1 200px"><b>Memoria</b> · Estimulazio kognitiboa, 2 saio astean</span><span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; color: #0F7A6C; white-space: nowrap">Gehituta ✓<button type="button" aria-label="Kendu planetik" title="Kendu planetik" style="border: 0; background: none; padding: 4px; cursor: pointer; display: inline-flex; border-radius: 6px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: #57606A; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></span></div>
+<div class="rec"><span class="sem s-medio">Ertaina</span><span style="flex: 1 1 200px"><b>Erosotasun sentsoriala</b> · Jangelan gune lasai bat gorde</span><button type="button" class="btn2">+ Gehitu</button></div>
+<button type="button" class="btn2" style="margin-top: 12px; align-self: flex-start">+ Gomendio propioa</button>
+</section>
+<section style="flex: 1 1 380px; min-width: 0; padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 18px">Plana</h2>
+<div class="obj"><span style="font-weight: 700">1</span><span><b>Helburua:</b> Bere sare soziala 5 pertsona hurbilera zabaltzea.<br>Dinamika: musika-tailerra taldean (astero) · Aldagaia: nahi gabeko bakardadea (Nire jendea)</span></div>
+<div class="obj"><span style="font-weight: 700">2</span><span><b>Helburua:</b> Memoria mantentzea.<br>Dinamika: estimulazio kognitiboa, 2 aldiz astean · Aldagaia: memoria (mikrozeregin kognitiboa)</span></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div class="fld"><label for="in">Intentsitatea</label><select id="in" class="inp"><option>Ertaina</option><option>Baxua</option><option>Altua</option></select></div>
+<div class="fld"><label for="rv">Berrikusteko data</label><input id="rv" class="inp" value="15/02/2027"></div>
+<div class="fld"><label for="rs">Arduraduna</label><select id="rs" class="inp"><option>Itziar Etxeberria</option></select></div>
+<div class="fld"><label for="ct">Testuingurua</label><select id="ct" class="inp"><option>Eguneko zentroa</option><option>Etxebizitza</option><option>Lan-ingurunea</option></select></div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":860}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

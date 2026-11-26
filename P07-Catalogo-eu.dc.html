@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="eu">
+<head>
+<meta charset="utf-8">
+<title>P07 · Katalogoa (admin)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0F7A6C}a:hover{color:#0B5F54}
+.nav{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:#1F2328;text-decoration:none;font-size:15px}
+.nav:hover{background:#EEF1F4;color:#1F2328}
+.nav-on{background:#D5F0EA;color:#0B5F54;font-weight:700}
+.sem{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:12px;font-size:13px;font-weight:700;white-space:nowrap}
+.sem::before{content:"";width:8px;height:8px;border-radius:4px;background:currentColor}
+.s-bajo{background:#DCFCE7;color:#166534}.s-medio{background:#FEF3C7;color:#854D0E}.s-alto{background:#FEE2E2;color:#991B1B}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:#0F7A6C;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border:none;font-family:inherit}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 14px;border-radius:8px;background:#FFFFFF;color:#1F2328;font-size:14px;font-weight:700;text-decoration:none;border:1px solid #8C959F;font-family:inherit}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{font-size:13px;font-weight:700}
+.inp{height:42px;box-sizing:border-box;padding:0 12px;border:1px solid #8C959F;border-radius:8px;font-family:inherit;font-size:14px;background:#FFFFFF;color:#1F2328}
+.t1{font-size:14px;font-weight:700;padding:8px 0 4px}
+.t2{font-size:14px;padding:4px 0 4px 16px}
+.t3{font-size:13px;padding:3px 0 3px 32px;color:#424A53}
+.t4{font-size:13px;padding:6px 8px 6px 48px;border-radius:6px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #EAEEF2;font-size:14px}
+.tab{min-height:44px;padding:0 18px;border:0;border-bottom:3px solid transparent;background:none;font-family:inherit;font-size:15px;font-weight:700;color:#57606A;cursor:pointer}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12px;color:#57606A;text-transform:uppercase;letter-spacing:.03em;padding:8px 10px;border-bottom:1px solid #D0D7DE}
+.tbl td{padding:10px;border-bottom:1px solid #EAEEF2;vertical-align:top}
+.card{padding:20px;border-radius:12px;background:#FFFFFF;border:1px solid #D0D7DE}
+.who{font-size:13px;color:#424A53;padding:8px 12px;border-radius:8px;background:#EEF8F5;align-self:flex-start}
+.mini{width:56px;height:36px;box-sizing:border-box;padding:0 8px;border:1px solid #8C959F;border-radius:8px;font-family:inherit;font-size:14px;text-align:center}
+</style>
+</helmet>
+<div style="min-height: 1000px; display: flex; flex-wrap: wrap; background: #F6F7F9; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1F2328">
+<nav aria-label="Menu nagusia" style="flex: 1 1 220px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 12px 16px"><svg width="36" height="36" viewBox="0 0 120 120" role="img" aria-label="biziadin+" style="flex-shrink: 0"><g style="stroke: #FFFFFF; stroke-width: 4"><circle cx="60" cy="30" r="22" fill="#3B9C4A"></circle><circle cx="88.53" cy="50.73" r="22" fill="#F2A900"></circle><circle cx="77.63" cy="84.27" r="22" fill="#E4572E"></circle><circle cx="42.37" cy="84.27" r="22" fill="#1D4ED8"></circle><circle cx="31.47" cy="50.73" r="22" fill="#17A398"></circle></g><circle cx="60" cy="60" r="12" fill="#FFFFFF"></circle><path d="M60 53 V67 M53 60 H67" style="stroke: #17A398; stroke-width: 6; stroke-linecap: round"></path></svg><span aria-hidden="true" style="font-family: 'Lexend', system-ui, sans-serif; font-size: 22px; line-height: 26px; font-weight: 700; letter-spacing: -0.01em"><span style="color: #1F2328">bizi</span><span style="color: #17A398">adin+</span></span></div>
+<a class="nav" href="P01-Dashboard-eu.dc.html">Nire pertsonak</a>
+<a class="nav" href="P04-Campanas-eu.dc.html">Kanpainak</a>
+<a class="nav" href="P05-PlanIntervencion-eu.dc.html">Esku-hartze planak</a>
+<a class="nav" href="P09-Recursos-eu.dc.html">Baliabideak</a>
+<a class="nav" href="P06-Centro-eu.dc.html">Zentroa eta gelak</a>
+<a class="nav nav-on" href="P07-Catalogo-eu.dc.html">Katalogoa (admin)</a>
+<div style="margin-top: 24px; padding: 12px; border-top: 1px solid #EAEEF2; font-size: 13px; line-height: 18px; color: #57606A; display: flex; flex-direction: column; gap: 8px"><div>Rola: administratzailea</div><div style="display: flex; align-items: center; gap: 8px"><label for="idioma" style="font-weight: 700; color: #1F2328">Hizkuntza</label><select id="idioma" style="flex: 1; min-width: 0; height: 36px; padding: 0 8px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit; font-size: 13px; background: #FFFFFF; color: #1F2328"><option>Gaztelania</option><option selected="">Euskara</option></select></div></div>
+<a class="nav" href="P00-AccesoAdituak-eu.dc.html">Irten</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<div><h1 style="margin: 0; font-size: 28px; line-height: 34px">Katalogoa</h1><div style="font-size: 14px; color: #57606A; margin-top: 4px">Zer neurtzen duen BIZIADIN+-ek eta zer gertatzen den emaitza bakoitzarekin. Edukia Zentro Liderrak eta 1. Zentro Laguntzaileak zehazten dute; hemen kargatu eta doitzen da.</div></div>
+<div role="tablist" aria-label="Katalogoaren atalak" style="display: flex; flex-wrap: wrap; border-bottom: 1px solid #D0D7DE">
+<button type="button" role="tab" class="tab" aria-selected="{{t0.sel}}" onClick="{{t0.pick}}" style="color: {{t0.color}}; border-bottom-color: {{t0.linea}}">Aldagaiak</button>
+<button type="button" role="tab" class="tab" aria-selected="{{t1.sel}}" onClick="{{t1.pick}}" style="color: {{t1.color}}; border-bottom-color: {{t1.linea}}">Gomendioak</button>
+<button type="button" role="tab" class="tab" aria-selected="{{t2.sel}}" onClick="{{t2.pick}}" style="color: {{t2.color}}; border-bottom-color: {{t2.linea}}">Neuroarkitektura</button>
+</div>
+<sc-if value="{{t0.on}}" hint-placeholder-val="{{ true }}">
+<nav aria-label="Ibilbidea" style="font-size: 14px; color: #57606A">Katalogoa › Fisikoa › <b style="color: #1F2328">Mina</b></nav>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<section aria-label="Katalogoaren zuhaitza" class="card" style="flex: 1 1 260px; padding: 16px 20px">
+<div style="font-size: 12px; color: #57606A; margin-bottom: 4px">Dimentsioa → Aldagaia → Jarduera</div>
+<div class="t1">Fisikoa</div>
+<div class="t2">Mina</div>
+<div class="t3" style="padding: 6px 8px 6px 32px; border-radius: 6px; background: #D5F0EA; font-weight: 700; color: #0B5F54">Galdera: zerbait min ematen dizu gaur?</div>
+<div class="t3" style="padding: 6px 8px 6px 32px">Galdera: gaizki lo egin duzu minagatik?</div>
+<button type="button" class="t3" style="padding: 6px 8px 6px 32px; display: block; width: 100%; text-align: left; border: 0; background: none; font-family: inherit; font-weight: 700; color: #0F7A6C; cursor: pointer">+ Gehitu jarduera</button>
+<div class="t2">Erorikoak</div>
+<div class="t2">Ibilera</div>
+<button type="button" class="t2" style="display: block; width: 100%; text-align: left; border: 0; background: none; font-family: inherit; font-weight: 700; color: #0F7A6C; cursor: pointer">+ Gehitu aldagaia</button>
+<div class="t1">Kognitiboa</div>
+<div class="t1">Emozionala</div>
+<div class="t1">Soziala</div>
+<div class="t1">Ingurumenekoa</div>
+<a href="P08-Mecanicas-eu.dc.html" style="display: block; margin-top: 12px; font-size: 14px; font-weight: 700">Ikusi mekaniken liburutegia →</a>
+</section>
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<form aria-label="Editatu jarduera" style="margin: 0; padding: 20px; border-radius: 12px; background: #FFFFFF; border: 2px solid #0F7A6C; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<div style="grid-column: 1 / -1"><h2 style="margin: 0; font-size: 17px">Jarduera · Galdera: zerbait min ematen dizu gaur?</h2><div style="font-size: 13px; color: #57606A; margin-top: 4px">«Mina» aldagaia · 2 jardueratik 1. Beste mekanika bat aukeratzean, eremuak aldatu egiten dira (ikusi mekaniken liburutegia).</div></div>
+<div class="fld"><label for="mc">Mekanika</label><select id="mc" class="inp"><option selected="">Galdera</option><option>Mikrozeregin kognitiboa</option><option>Nire jendea</option><option>Nire espazioa</option><option>Behaketa profesionala</option></select></div>
+<div class="fld"><label for="qn">Nork erantzuten du</label><select id="qn" class="inp"><option>Pertsona erabiltzailea (edo Lagundutako modua)</option><option>Profesionala bakarrik</option></select></div>
+<div class="fld" style="grid-column: 1 / -1"><label for="tx">Testua irakurketa errazean</label><input id="tx" class="inp" value="Zerbait min ematen dizu gaur?"></div>
+<div class="fld"><label for="pc">Piktograma</label><input id="pc" class="inp" type="file"></div>
+<div class="fld"><label for="pt">Erantzunen puntuazioa</label><input id="pt" class="inp" value="Ez = 0 · Pixka bat = 1 · Dezente = 2 · Asko = 3"></div>
+</form>
+<section class="card" style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px"><h2 style="margin: 0; font-size: 17px">«Mina» aldagaiaren atalaseak</h2></div>
+<table class="tbl"><thead><tr><th>Maila</th><th>Puntuazioa</th><th>Pertsonak ikusten du (Lagun)</th><th>Profesionalak ikusten du (Adituak)</th></tr></thead><tbody><tr><td><span class="sem s-bajo">Baxua</span></td><td>0 – 1</td><td>Baliabidea: «Luzaketa leunak» (bideoa)</td><td>—</td></tr><tr><td><span class="sem s-medio">Ertaina</span></td><td>2</td><td>Baliabidea: «Kontatu zure hezitzaileari» (piktograma)</td><td>Gomendioa: mina berrikusi hurrengo saioan</td></tr><tr><td><span class="sem s-alto">Altua</span></td><td>3</td><td><a href="P09-Recursos-eu.dc.html" style="font-weight: 700; text-decoration: none">+ Gehitu liburutegiko baliabidea</a></td><td><b>Alerta</b> Nire pertsonak atalean + gomendioa: fisioterapia-balorazioa</td></tr></tbody></table>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px"><b>Joera:</b> azken <input class="mini" value="3" aria-label="Begiratzen diren saioak"> saioetatik <input class="mini" value="2" aria-label="Saio kopurua">tan Ertaina ateratzen bada, <span class="sem s-alto">Altua</span> izatera pasatzen da.</div>
+<div style="display: flex; justify-content: flex-end; gap: 10px"><button type="button" class="btn">Gorde</button></div>
+</section>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{t1.on}}" hint-placeholder-val="{{ false }}">
+<section class="card" style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 10px"><div><h2 style="margin: 0; font-size: 17px">Gomendio-arauak</h2><div style="font-size: 14px; color: #424A53; margin-top: 4px">Aldagaia + arrisku-maila → gomendioa. Esku-hartze planaren proposamenak sortzen dituzte (P05); profesionalak gehitu, egokitu edo berea idazten du.</div></div><div style="display: flex; gap: 8px"><button type="button" class="btn">+ Arau berria</button></div></div>
+<table class="tbl"><thead><tr><th>Aldagaia</th><th>Maila</th><th>Gomendioa</th></tr></thead><tbody><tr><td>Nahi gabeko bakardadea</td><td><span class="sem s-alto">Altua</span></td><td>Komunitateko asteroko talde-dinamika batean parte hartu</td></tr><tr><td>Nahi gabeko bakardadea</td><td><span class="sem s-medio">Ertaina</span></td><td>Familiarekin edo lagunekin hamabostean behineko harremana</td></tr><tr><td>Laguntza-sarea</td><td><span class="sem s-alto">Altua</span></td><td>Zentrotik kanpoko erreferentziazko pertsona bat identifikatu</td></tr><tr><td>Memoria</td><td><span class="sem s-medio">Ertaina</span></td><td>Estimulazio kognitiboa, 2 aldiz astean</td></tr><tr><td>Mina</td><td><span class="sem s-alto">Altua</span></td><td>Fisioterapia-balorazioa</td></tr></tbody></table>
+<div class="who">Betetzen du: 1. Zentro Laguntzailea (4.6 ekintza)</div>
+</section>
+</sc-if>
+<sc-if value="{{t2.on}}" hint-placeholder-val="{{ false }}">
+<section class="card" style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 10px"><div><h2 style="margin: 0; font-size: 17px">Neuroarkitektura-irizpideak</h2><div style="font-size: 14px; color: #424A53; margin-top: 4px">Gela bakoitzaren berrikuspen teknikoan erabiltzen dira (P06). Irizpide batek «Ez» ateratzen badu, hobekuntza bat proposatzen da. 18tik 4 erakusten dira.</div></div><div style="display: flex; gap: 8px"><button type="button" class="btn">+ Irizpide berria</button></div></div>
+<table class="tbl"><thead><tr><th>Irizpidea</th><th>Espazioa</th><th>Hobekuntza «Ez» bada</th></tr></thead><tbody><tr><td>Piktogramadun seinaleak sarreran</td><td>Barrukoa</td><td>Piktogramak jarri ateetan eta korridoreetan</td></tr><tr><td>Argiztapen erregulagarria, liluramendurik gabe</td><td>Barrukoa</td><td>Gortinak edo estoreak eta argi erregulagarria</td></tr><tr><td>Zarataren kontrola (material xurgatzaileak)</td><td>Barrukoa</td><td>Panel xurgatzaileak eta feltroa aulkien hanketan</td></tr><tr><td>Gune lasaia, erabilgarri eta seinaleztatuta</td><td>Barrukoa / kanpokoa</td><td>Lasaitasun-txoko bat egokitu eta seinaleztatu</td></tr></tbody></table>
+<div class="who">Betetzen du: Zentro Liderra (gida, 4.8 ekintza) · Neurtzeko tresna 2. Zentro Laguntzailearena da (4.9 ekintza)</div>
+</section>
+</sc-if>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1000}}'>
+class Component extends DCLogic {
+renderVals() {
+const s = this.state && this.state.tab !== undefined ? this.state.tab : 0;
+const v = {};
+[0, 1, 2].forEach(i => { v['t' + i] = { on: i === s, sel: i === s ? 'true' : 'false', color: i === s ? '#0B5F54' : '#57606A', linea: i === s ? '#0F7A6C' : 'transparent', pick: () => this.setState({ tab: i }) }; });
+return v;
+}
+}
+</script>
+</body>
+</html>

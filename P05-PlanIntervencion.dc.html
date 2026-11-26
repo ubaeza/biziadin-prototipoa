@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>P05 · Plan de intervención</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0F7A6C}a:hover{color:#0B5F54}
+.nav{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:#1F2328;text-decoration:none;font-size:15px}
+.nav:hover{background:#EEF1F4;color:#1F2328}
+.nav-on{background:#D5F0EA;color:#0B5F54;font-weight:700}
+.sem{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:12px;font-size:13px;font-weight:700;white-space:nowrap}
+.sem::before{content:"";width:8px;height:8px;border-radius:4px;background:currentColor}
+.s-bajo{background:#DCFCE7;color:#166534}.s-medio{background:#FEF3C7;color:#854D0E}.s-alto{background:#FEE2E2;color:#991B1B}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:#0F7A6C;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border:none;font-family:inherit}
+.btn:hover{background:#0B5F54;color:#FFFFFF}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 14px;border-radius:8px;background:#FFFFFF;color:#1F2328;font-size:14px;font-weight:700;text-decoration:none;border:1px solid #8C959F;font-family:inherit}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{font-size:13px;font-weight:700}
+.inp{height:42px;box-sizing:border-box;padding:0 12px;border:1px solid #8C959F;border-radius:8px;font-family:inherit;font-size:14px;background:#FFFFFF;color:#1F2328}
+.rec{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #EAEEF2;font-size:14px}
+.obj{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:8px;background:#F6F8FA;font-size:14px;line-height:20px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12px;color:#57606A;font-weight:700;padding:10px 12px;border-bottom:1px solid #D0D7DE;white-space:nowrap}
+.tbl td{padding:12px;border-bottom:1px solid #EAEEF2;white-space:nowrap}
+.sem2{display:inline-block;padding:3px 10px;border-radius:12px;font-size:13px;font-weight:700;white-space:nowrap}
+</style>
+</helmet>
+<div style="min-height: 860px; display: flex; flex-wrap: wrap; background: #F6F7F9; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1F2328">
+<nav aria-label="Menú principal" style="flex: 1 1 220px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 12px 16px"><svg width="36" height="36" viewBox="0 0 120 120" role="img" aria-label="biziadin+" style="flex-shrink: 0"><g style="stroke: #FFFFFF; stroke-width: 4"><circle cx="60" cy="30" r="22" fill="#3B9C4A"></circle><circle cx="88.53" cy="50.73" r="22" fill="#F2A900"></circle><circle cx="77.63" cy="84.27" r="22" fill="#E4572E"></circle><circle cx="42.37" cy="84.27" r="22" fill="#1D4ED8"></circle><circle cx="31.47" cy="50.73" r="22" fill="#17A398"></circle></g><circle cx="60" cy="60" r="12" fill="#FFFFFF"></circle><path d="M60 53 V67 M53 60 H67" style="stroke: #17A398; stroke-width: 6; stroke-linecap: round"></path></svg><span aria-hidden="true" style="font-family: 'Lexend', system-ui, sans-serif; font-size: 22px; line-height: 26px; font-weight: 700; letter-spacing: -0.01em"><span style="color: #1F2328">bizi</span><span style="color: #17A398">adin+</span></span></div>
+<a class="nav" href="P01-Dashboard.dc.html">Mis personas</a>
+<a class="nav" href="P04-Campanas.dc.html">Campañas</a>
+<a class="nav nav-on" href="P05-PlanIntervencion.dc.html">Planes de intervención</a>
+<a class="nav" href="P09-Recursos.dc.html">Recursos</a>
+<a class="nav" href="P06-Centro.dc.html">Centro y estancias</a>
+<a class="nav" href="P07-Catalogo.dc.html">Catálogo (admin)</a>
+<div style="margin-top: 24px; padding: 12px; border-top: 1px solid #EAEEF2; font-size: 13px; line-height: 18px; color: #57606A; display: flex; flex-direction: column; gap: 8px"><div>Itziar Etxeberria · Educadora<br>[Centro de ejemplo]</div><div style="display: flex; align-items: center; gap: 8px"><label for="idioma" style="font-weight: 700; color: #1F2328">Idioma</label><select id="idioma" style="flex: 1; min-width: 0; height: 36px; padding: 0 8px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit; font-size: 13px; background: #FFFFFF; color: #1F2328"><option selected="">Castellano</option><option>Euskera</option></select></div></div>
+<a class="nav" href="P00-AccesoAdituak.dc.html">Salir</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px"><nav aria-label="Ruta" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px; padding: 8px 12px; border-radius: 8px; background: #EEF8F5; align-self: flex-start"><a href="P01-Dashboard.dc.html" style="color: #0F7A6C; text-decoration: none; font-weight: 700">Mis personas</a><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: #8C959F; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M9 5l7 7-7 7"></path></svg><a href="P02-FichaPersona.dc.html" style="color: #0F7A6C; text-decoration: none; font-weight: 700">Ane G.</a><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: #8C959F; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M9 5l7 7-7 7"></path></svg><span aria-current="page" style="color: #424A53">Plan de intervención</span></nav><div style="display: flex; align-items: center; gap: 8px"><label for="bp" style="font-size: 13px; font-weight: 700; white-space: nowrap">Ver el plan de</label><div style="position: relative"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="position: absolute; left: 10px; top: 13px; fill: none; stroke: #57606A; stroke-width: 2.5; stroke-linecap: round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input id="bp" class="inp" type="search" list="personas" value="Ane G." style="width: 240px; padding-left: 32px"></div><datalist id="personas"><option value="Ane G."></option><option value="Iker R."></option><option value="Jon A."></option><option value="Leire M."></option><option value="Ainhoa P."></option></datalist></div></div>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div><h1 style="margin: 0; font-size: 28px; line-height: 34px">Plan de intervención · Ane G.</h1><div style="font-size: 14px; color: #57606A; margin-top: 4px">Borrador · basado en la evaluación del 15/11/2026</div></div>
+<div style="display: flex; gap: 10px"><button type="button" class="btn2">Exportar PDF</button><button type="button" class="btn">Guardar plan</button></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<section style="flex: 1 1 380px; min-width: 0; padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: flex; flex-direction: column">
+<h2 style="margin: 0 0 4px; font-size: 18px">Recomendaciones propuestas</h2>
+<div style="font-size: 13px; color: #57606A; margin-bottom: 6px">Generadas por variable y nivel de riesgo. Tú decides cuáles entran en el plan.</div>
+<div class="rec"><span class="sem s-alto">Alto</span><span style="flex: 1 1 200px"><b>Soledad no deseada</b> · Participar en una dinámica grupal semanal en la comunidad</span><span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; color: #0F7A6C; white-space: nowrap">Añadida ✓<button type="button" aria-label="Quitar del plan" title="Quitar del plan" style="border: 0; background: none; padding: 4px; cursor: pointer; display: inline-flex; border-radius: 6px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: #57606A; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></span></div>
+<div class="rec"><span class="sem s-alto">Alto</span><span style="flex: 1 1 200px"><b>Red de apoyo</b> · Contacto quincenal programado con familia o amistades</span><button type="button" class="btn2">+ Añadir</button></div>
+<div class="rec"><span class="sem s-medio">Medio</span><span style="flex: 1 1 200px"><b>Memoria</b> · Estimulación cognitiva 2 sesiones/semana</span><span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; color: #0F7A6C; white-space: nowrap">Añadida ✓<button type="button" aria-label="Quitar del plan" title="Quitar del plan" style="border: 0; background: none; padding: 4px; cursor: pointer; display: inline-flex; border-radius: 6px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: #57606A; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg></button></span></div>
+<div class="rec"><span class="sem s-medio">Medio</span><span style="flex: 1 1 200px"><b>Confort sensorial</b> · Reservar zona tranquila en el comedor</span><button type="button" class="btn2">+ Añadir</button></div>
+<button type="button" class="btn2" style="margin-top: 12px; align-self: flex-start">+ Recomendación propia</button>
+</section>
+<section style="flex: 1 1 380px; min-width: 0; padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 18px">El plan</h2>
+<div class="obj"><span style="font-weight: 700">1</span><span><b>Objetivo:</b> Ampliar su red social a 5 personas cercanas.<br>Dinámica: taller grupal de música (semanal) · Variable: soledad no deseada (Mi gente)</span></div>
+<div class="obj"><span style="font-weight: 700">2</span><span><b>Objetivo:</b> Mantener la memoria.<br>Dinámica: estimulación cognitiva 2×/semana · Variable: memoria (microtarea cognitiva)</span></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div class="fld"><label for="in">Intensidad</label><select id="in" class="inp"><option>Media</option><option>Baja</option><option>Alta</option></select></div>
+<div class="fld"><label for="rv">Fecha de revisión</label><input id="rv" class="inp" value="15/02/2027"></div>
+<div class="fld"><label for="rs">Responsable</label><select id="rs" class="inp"><option>Itziar Etxeberria</option></select></div>
+<div class="fld"><label for="ct">Contexto</label><select id="ct" class="inp"><option>Centro de día</option><option>Vivienda</option><option>Entorno laboral</option></select></div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":860}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>P01 · Dashboard profesional</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0F7A6C}a:hover{color:#0B5F54}
+.nav{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:#1F2328;text-decoration:none;font-size:15px}
+.nav:hover{background:#EEF1F4;color:#1F2328}
+.nav-on{background:#D5F0EA;color:#0B5F54;font-weight:700}
+.sem{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:12px;font-size:13px;font-weight:700;white-space:nowrap}
+.sem::before{content:"";width:8px;height:8px;border-radius:4px;background:currentColor}
+.s-bajo{background:#DCFCE7;color:#166534}.s-medio{background:#FEF3C7;color:#854D0E}.s-alto{background:#FEE2E2;color:#991B1B}.s-na{background:#EEF1F4;color:#57606A}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:#0F7A6C;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border:none;font-family:inherit}
+.btn:hover{background:#0B5F54;color:#FFFFFF}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:#FFFFFF;color:#1F2328;font-size:15px;font-weight:700;text-decoration:none;border:1px solid #8C959F;font-family:inherit}
+.btn2:hover{background:#F6F8FA;color:#1F2328}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12px;color:#57606A;font-weight:700;padding:10px 12px;border-bottom:1px solid #D0D7DE;white-space:nowrap}
+.tbl td{padding:12px;border-bottom:1px solid #EAEEF2;white-space:nowrap}
+</style>
+</helmet>
+<div style="min-height: 860px; display: flex; flex-wrap: wrap; background: #F6F7F9; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1F2328">
+<nav aria-label="Menú principal" style="flex: 1 1 220px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 12px 16px"><svg width="36" height="36" viewBox="0 0 120 120" role="img" aria-label="biziadin+" style="flex-shrink: 0"><g style="stroke: #FFFFFF; stroke-width: 4"><circle cx="60" cy="30" r="22" fill="#3B9C4A"></circle><circle cx="88.53" cy="50.73" r="22" fill="#F2A900"></circle><circle cx="77.63" cy="84.27" r="22" fill="#E4572E"></circle><circle cx="42.37" cy="84.27" r="22" fill="#1D4ED8"></circle><circle cx="31.47" cy="50.73" r="22" fill="#17A398"></circle></g><circle cx="60" cy="60" r="12" fill="#FFFFFF"></circle><path d="M60 53 V67 M53 60 H67" style="stroke: #17A398; stroke-width: 6; stroke-linecap: round"></path></svg><span aria-hidden="true" style="font-family: 'Lexend', system-ui, sans-serif; font-size: 22px; line-height: 26px; font-weight: 700; letter-spacing: -0.01em"><span style="color: #1F2328">bizi</span><span style="color: #17A398">adin+</span></span></div>
+<a class="nav nav-on" href="P01-Dashboard.dc.html">Mis personas</a>
+<a class="nav" href="P04-Campanas.dc.html">Campañas</a>
+<a class="nav" href="P05-PlanIntervencion.dc.html">Planes de intervención</a>
+<a class="nav" href="P09-Recursos.dc.html">Recursos</a>
+<a class="nav" href="P06-Centro.dc.html">Centro y estancias</a>
+<a class="nav" href="P07-Catalogo.dc.html">Catálogo (admin)</a>
+<div style="margin-top: 24px; padding: 12px; border-top: 1px solid #EAEEF2; font-size: 13px; line-height: 18px; color: #57606A; display: flex; flex-direction: column; gap: 8px"><div>Itziar Etxeberria · Educadora<br>[Centro de ejemplo]</div><div style="display: flex; align-items: center; gap: 8px"><label for="idioma" style="font-weight: 700; color: #1F2328">Idioma</label><select id="idioma" style="flex: 1; min-width: 0; height: 36px; padding: 0 8px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit; font-size: 13px; background: #FFFFFF; color: #1F2328"><option selected="">Castellano</option><option>Euskera</option></select></div></div>
+<a class="nav" href="P00-AccesoAdituak.dc.html">Salir</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div>
+<h1 style="margin: 0; font-size: 28px; line-height: 34px">Mis personas</h1>
+<div style="font-size: 14px; color: #57606A; margin-top: 4px">12 personas a tu cargo · datos de ejemplo</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a class="btn" href="P03-AltaPersona.dc.html">+ Dar de alta</a>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+<div style="padding: 18px; border-radius: 12px; background: #FFFFFF; border: 1px solid #F3B4B4"><div style="font-size: 26px; font-weight: 700; color: #991B1B">2</div><div style="font-size: 14px">Personas con riesgo alto en alguna dimensión</div></div>
+<div style="padding: 18px; border-radius: 12px; background: #FFFFFF; border: 1px solid #F1CF8C"><div style="font-size: 26px; font-weight: 700; color: #854D0E">3</div><div style="font-size: 14px">Personas con observación profesional por actualizar</div></div>
+<div style="padding: 18px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE"><div style="font-size: 26px; font-weight: 700">4</div><div style="font-size: 14px">Personas sin responder hace más de 7 días</div></div>
+</div>
+<section style="padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 4px; flex: 1 1 220px"><label for="q" style="font-size: 13px; font-weight: 700">Buscar persona</label><input id="q" type="search" placeholder="Nombre o código" style="height: 40px; padding: 0 12px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit; font-size: 14px"></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><label for="fd" style="font-size: 13px; font-weight: 700">Dimensión</label><select id="fd" style="height: 40px; padding: 0 10px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit; font-size: 14px"><option>Todas</option><option>Física</option><option>Cognitiva</option><option>Emocional</option><option>Social</option><option>Ambiental</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><label for="fn" style="font-size: 13px; font-weight: 700">Nivel</label><select id="fn" style="height: 40px; padding: 0 10px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit; font-size: 14px"><option>Todos</option><option>Alto</option><option>Medio</option><option>Bajo</option></select></div>
+</div>
+<div style="overflow-x: auto">
+<table class="tbl">
+<thead><tr><th>Persona</th><th>Física</th><th>Cognitiva</th><th>Emocional</th><th>Social</th><th>Ambiental</th><th>Última sesión</th><th><span style="position: absolute; left: -9999px">Acción</span></th></tr></thead>
+<tbody>
+<tr><td><b>Ane G.</b></td><td><span class="sem s-bajo">Bajo</span></td><td><span class="sem s-medio">Medio</span></td><td><span class="sem s-bajo">Bajo</span></td><td><span class="sem s-alto">Alto</span></td><td><span class="sem s-medio">Medio</span></td><td>Hoy · Autónoma</td><td><a class="btn2" href="P02-FichaPersona.dc.html">Abrir</a></td></tr>
+<tr><td><b>Jon A.</b></td><td><span class="sem s-medio">Medio</span></td><td><span class="sem s-alto">Alto</span></td><td><span class="sem s-medio">Medio</span></td><td><span class="sem s-medio">Medio</span></td><td><span class="sem s-bajo">Bajo</span></td><td>Ayer · Asistida</td><td><a class="btn2" href="P02-FichaPersona.dc.html">Abrir</a></td></tr>
+<tr><td><b>Leire M.</b></td><td><span class="sem s-bajo">Bajo</span></td><td><span class="sem s-bajo">Bajo</span></td><td><span class="sem s-bajo">Bajo</span></td><td><span class="sem s-bajo">Bajo</span></td><td><span class="sem s-bajo">Bajo</span></td><td>Hace 3 días · Autónoma</td><td><a class="btn2" href="P02-FichaPersona.dc.html">Abrir</a></td></tr>
+<tr><td><b>Iker R.</b></td><td><span class="sem s-alto">Alto</span></td><td><span class="sem s-medio">Medio</span></td><td><span class="sem s-medio">Medio</span></td><td><span class="sem s-bajo">Bajo</span></td><td><span class="sem s-medio">Medio</span></td><td style="color: #991B1B; font-weight: 700">Hace 9 días</td><td><a class="btn2" href="P02-FichaPersona.dc.html">Abrir</a></td></tr>
+<tr><td><b>Ainhoa P.</b></td><td><span class="sem s-na">Sin datos</span></td><td><span class="sem s-na">Sin datos</span></td><td><span class="sem s-na">Sin datos</span></td><td><span class="sem s-na">Sin datos</span></td><td><span class="sem s-na">Sin datos</span></td><td>Evaluación integral en curso</td><td><a class="btn2" href="P02-FichaPersona.dc.html">Abrir</a></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section style="padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 18px">Observación profesional por actualizar</h2>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #EAEEF2"><div><b>Jon A.</b> · Pruebas físicas sin actualizar desde septiembre</div><a class="btn2" href="P02-FichaPersona.dc.html#datos-equipo">Abrir ficha</a></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #EAEEF2"><div><b>Iker R.</b> · Falta registrar caídas y medicación</div><a class="btn2" href="P02-FichaPersona.dc.html#datos-equipo">Abrir ficha</a></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0"><div><b>Ainhoa P.</b> · Sin observación profesional todavía</div><a class="btn2" href="P02-FichaPersona.dc.html#datos-equipo">Abrir ficha</a></div>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":860}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

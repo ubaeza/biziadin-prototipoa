@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>U04b · Pregunta en modo Asistido</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0F7A6C}a:hover{color:#0B5F54}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; padding: 24px 24px 28px; display: flex; flex-direction: column; gap: 18px; background: #F6F7F9; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1F2328">
+<sc-if value="{{asistido}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 14px; background: #FEF3C7; border: 2px solid #F2A900; color: #78350F"><svg width="40" height="40" viewBox="0 0 64 64" role="img" aria-label="Pictograma: dos personas juntas"><circle cx="20" cy="11" r="7" fill="#C98E62"></circle><rect x="13" y="20" width="14" height="22" rx="7" fill="#1D4ED8"></rect><rect x="14" y="38" width="5" height="18" rx="2.5" fill="#1D4ED8"></rect><rect x="21" y="38" width="5" height="18" rx="2.5" fill="#1D4ED8"></rect><circle cx="44" cy="11" r="7" fill="#8A5A3B"></circle><rect x="37" y="20" width="14" height="22" rx="7" fill="#E4572E"></rect><rect x="38" y="38" width="5" height="18" rx="2.5" fill="#E4572E"></rect><rect x="45" y="38" width="5" height="18" rx="2.5" fill="#E4572E"></rect><rect x="25" y="28" width="14" height="5" rx="2.5" fill="#C98E62"></rect></svg><div style="flex: 1; font-size: 15px; line-height: 20px"><b>Modo Asistido</b><br>Itziar acompaña a Ane</div></div>
+</sc-if>
+<div style="display: flex; align-items: center; gap: 12px">
+<a href="U03-Hoy.dc.html" aria-label="Volver" style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 12px; border: 2px solid #8C959F; display: flex; align-items: center; justify-content: center; color: #1F2328"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+<div style="flex: 1; display: flex; gap: 6px" aria-label="Actividad 1 de 2"><div style="flex: 1; height: 12px; border-radius: 6px; background: #0F7A6C"></div><div style="flex: 1; height: 12px; border-radius: 6px; background: #D0D7DE"></div></div>
+<div style="font-size: 16px; color: #57606A">1 de 2</div>
+</div>
+<div style="width: 100%; height: 170px; border-radius: 20px; background: #D5F0EA; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #0B5F54"><svg width="116" height="116" viewBox="0 0 64 64" role="img" aria-label="Pictograma: cama con una luna"><rect x="6" y="26" width="6" height="28" rx="3" fill="#424A53"></rect><rect x="6" y="40" width="52" height="8" rx="2" fill="#424A53"></rect><rect x="52" y="40" width="6" height="14" rx="3" fill="#424A53"></rect><rect x="12" y="31" width="12" height="9" rx="4" fill="#FFFFFF"></rect><rect x="24" y="30" width="34" height="10" rx="4" fill="#1D4ED8"></rect><path fill="#F2A900" d="M49 3 A11 11 0 1 0 49 25 A2.75 11 0 0 1 49 3 Z"></path></svg></div>
+<div style="display: flex; align-items: flex-start; gap: 12px">
+<div style="flex: 1; font-size: 28px; line-height: 34px; font-weight: 700">¿Cómo has dormido esta noche?</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{opciones}}" as="o" hint-placeholder-count="4">
+<button type="button" onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" style="height: 112px; border-radius: 16px; background: #FFFFFF; border: {{o.borde}}; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; font-family: inherit; font-size: 19px; font-weight: 700; color: #1F2328">
+<svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" style="fill: none; stroke: #1F2328; stroke-width: 2.5; stroke-linecap: round"><circle cx="22" cy="22" r="19"></circle><circle cx="15" cy="17" r="1.5" style="fill: #1F2328"></circle><circle cx="29" cy="17" r="1.5" style="fill: #1F2328"></circle><path d="{{o.boca}}"></path></svg>
+{{o.label}}
+</button>
+</sc-for>
+</div>
+<a href="U07-Memoria.dc.html" style="margin-top: auto; height: 64px; border-radius: 16px; background: #0F7A6C; color: #FFFFFF; font-size: 22px; font-weight: 700; display: flex; align-items: center; justify-content: center; text-decoration: none">Siguiente</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"asistido":{"editor":"boolean","default":true},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+const sel = this.state && this.state.sel !== undefined ? this.state.sel : 1;
+const base = [
+{ label: 'Muy bien', boca: 'M13 26 Q22 35 31 26' },
+{ label: 'Bien', boca: 'M14 27 Q22 31 30 27' },
+{ label: 'Regular', boca: 'M14 29 L30 29' },
+{ label: 'Mal', boca: 'M13 32 Q22 24 31 32' }
+];
+const opciones = base.map((o, i) => ({
+...o,
+pressed: i === sel ? 'true' : 'false',
+borde: i === sel ? '4px solid #0F7A6C' : '2px solid #D0D7DE',
+pick: () => this.setState({ sel: i })
+}));
+return { asistido: this.props.asistido ?? true, opciones };
+}
+}
+</script>
+</body>
+</html>

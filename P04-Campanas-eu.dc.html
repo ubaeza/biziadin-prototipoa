@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="eu">
+<head>
+<meta charset="utf-8">
+<title>P04 · Kanpainak</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0F7A6C}a:hover{color:#0B5F54}
+.nav{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;color:#1F2328;text-decoration:none;font-size:15px}
+.nav:hover{background:#EEF1F4;color:#1F2328}
+.nav-on{background:#D5F0EA;color:#0B5F54;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:#0F7A6C;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border:none;font-family:inherit}
+.btn:hover{background:#0B5F54;color:#FFFFFF}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:8px;background:#FFFFFF;color:#1F2328;font-size:14px;font-weight:700;text-decoration:none;border:1px solid #8C959F;font-family:inherit}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12px;color:#57606A;font-weight:700;padding:10px 12px;border-bottom:1px solid #D0D7DE;white-space:nowrap}
+.tbl td{padding:12px;border-bottom:1px solid #EAEEF2;white-space:nowrap}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{font-size:13px;font-weight:700}
+.inp{height:42px;box-sizing:border-box;padding:0 12px;border:1px solid #8C959F;border-radius:8px;font-family:inherit;font-size:14px;background:#FFFFFF;color:#1F2328}
+.dim{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;font-weight:700;background:#EEF1F4;color:#424A53}
+.item{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #EAEEF2;font-size:14px}
+.tag{display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700}
+</style>
+</helmet>
+<div style="min-height: 860px; display: flex; flex-wrap: wrap; background: #F6F7F9; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1F2328">
+<nav aria-label="Menu nagusia" style="flex: 1 1 220px; box-sizing: border-box; padding: 24px 16px; background: #FFFFFF; border-right: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 12px 16px"><svg width="36" height="36" viewBox="0 0 120 120" role="img" aria-label="biziadin+" style="flex-shrink: 0"><g style="stroke: #FFFFFF; stroke-width: 4"><circle cx="60" cy="30" r="22" fill="#3B9C4A"></circle><circle cx="88.53" cy="50.73" r="22" fill="#F2A900"></circle><circle cx="77.63" cy="84.27" r="22" fill="#E4572E"></circle><circle cx="42.37" cy="84.27" r="22" fill="#1D4ED8"></circle><circle cx="31.47" cy="50.73" r="22" fill="#17A398"></circle></g><circle cx="60" cy="60" r="12" fill="#FFFFFF"></circle><path d="M60 53 V67 M53 60 H67" style="stroke: #17A398; stroke-width: 6; stroke-linecap: round"></path></svg><span aria-hidden="true" style="font-family: 'Lexend', system-ui, sans-serif; font-size: 22px; line-height: 26px; font-weight: 700; letter-spacing: -0.01em"><span style="color: #1F2328">bizi</span><span style="color: #17A398">adin+</span></span></div>
+<a class="nav" href="P01-Dashboard-eu.dc.html">Nire pertsonak</a>
+<a class="nav nav-on" href="P04-Campanas-eu.dc.html">Kanpainak</a>
+<a class="nav" href="P05-PlanIntervencion-eu.dc.html">Esku-hartze planak</a>
+<a class="nav" href="P09-Recursos-eu.dc.html">Baliabideak</a>
+<a class="nav" href="P06-Centro-eu.dc.html">Zentroa eta gelak</a>
+<a class="nav" href="P07-Catalogo-eu.dc.html">Katalogoa (admin)</a>
+<div style="margin-top: 24px; padding: 12px; border-top: 1px solid #EAEEF2; font-size: 13px; line-height: 18px; color: #57606A; display: flex; flex-direction: column; gap: 8px"><div>Itziar Etxeberria · Hezitzailea<br>[Adibide-zentroa]</div><div style="display: flex; align-items: center; gap: 8px"><label for="idioma" style="font-weight: 700; color: #1F2328">Hizkuntza</label><select id="idioma" style="flex: 1; min-width: 0; height: 36px; padding: 0 8px; border: 1px solid #8C959F; border-radius: 8px; font-family: inherit; font-size: 13px; background: #FFFFFF; color: #1F2328"><option>Gaztelania</option><option selected="">Euskara</option></select></div></div>
+<a class="nav" href="P00-AccesoAdituak-eu.dc.html">Irten</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div><h1 style="margin: 0; font-size: 28px; line-height: 34px">Kanpainak</h1><div style="font-size: 14px; color: #57606A; margin-top: 4px">Zer galdetzen den, nori eta noiz. Txantiloiak bikoiztu eta egokitu egiten dira.</div></div>
+<button type="button" class="btn">+ Kanpaina berria</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section style=" padding: 20px; border-radius: 12px; background: #FFFFFF; border: 1px solid #D0D7DE; display: flex; flex-direction: column; gap: 10px">
+<div style="overflow-x: auto"><table class="tbl"><thead><tr><th>Kanpaina</th><th>Egoera</th><th>Hartzaileak</th><th>Maiztasuna</th><th>Aurrerapena</th><th><span style="position: absolute; left: -9999px">Ekintzak</span></th></tr></thead><tbody>
+<tr style="background: {{c0.fondo}}"><td><b>Hasierako ebaluazio integrala</b><br><span style="font-size: 12px; color: #57606A">Txantiloia · 5 dimentsio · 32 jarduera</span></td><td><span class="tag" style="background: #DCFCE7; color: #166534">Aktiboa</span></td><td>12 pertsona</td><td>2 egunean</td><td>68 %</td><td style="display: flex; gap: 8px"><button type="button" class="btn2" onClick="{{c0.pick}}" aria-pressed="{{c0.pressed}}" aria-label="Editatu kanpaina" style="border-color: {{c0.borde}}; color: {{c0.color}}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 20h4L19 9l-4-4L4 16v4z"></path><path d="M14 6l4 4"></path></svg></button><button type="button" class="btn2">Bikoiztu</button></td></tr>
+<tr style="background: {{c1.fondo}}"><td><b>Jarraipen emozionala eta soziala</b><br><span style="font-size: 12px; color: #57606A">Txantiloia · 2 dimentsio · 6 jarduera</span></td><td><span class="tag" style="background: #DCFCE7; color: #166534">Aktiboa</span></td><td>12 pertsona</td><td>2 astean</td><td>Etengabea</td><td style="display: flex; gap: 8px"><button type="button" class="btn2" onClick="{{c1.pick}}" aria-pressed="{{c1.pressed}}" aria-label="Editatu kanpaina" style="border-color: {{c1.borde}}; color: {{c1.color}}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 20h4L19 9l-4-4L4 16v4z"></path><path d="M14 6l4 4"></path></svg></button><button type="button" class="btn2">Bikoiztu</button></td></tr>
+<tr style="background: {{c2.fondo}}"><td><b>Jarraipen fisikoa</b><br><span style="font-size: 12px; color: #57606A">Txantiloia · dimentsio 1 · 5 jarduera</span></td><td><span class="tag" style="background: #EEF1F4; color: #424A53">Programatuta</span></td><td>8 pertsona</td><td>2 hilean</td><td>—</td><td style="display: flex; gap: 8px"><button type="button" class="btn2" onClick="{{c2.pick}}" aria-pressed="{{c2.pressed}}" aria-label="Editatu kanpaina" style="border-color: {{c2.borde}}; color: {{c2.color}}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 20h4L19 9l-4-4L4 16v4z"></path><path d="M14 6l4 4"></path></svg></button><button type="button" class="btn2">Bikoiztu</button></td></tr>
+</tbody></table></div>
+<div style="font-size: 13px; color: #57606A; padding-top: 6px">Gehienez 2 jarduera egunean pertsona bakoitzeko, bere kanpaina guztiak batuta.</div>
+</section>
+</div>
+<form aria-label="Editatu kanpaina" style="flex: 1 1 340px; margin: 0; padding: 20px; border-radius: 12px; background: #FFFFFF; border: 2px solid #0F7A6C; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 17px">Editatu: {{sel.nombre}}</h2>
+<div class="fld"><label for="cn">Izena</label><input id="cn" class="inp" value="{{sel.nombre}}"></div>
+<div style="display: flex; flex-direction: column"><div style="font-size: 13px; font-weight: 700; margin-bottom: 4px">Jarduerak, ordenan</div>
+<div class="item"><span style="color: #57606A">1</span><span style="flex: 1">Nola sentitzen zara aste honetan?</span><span class="dim">Emozionala</span></div>
+<div class="item"><span style="color: #57606A">2</span><span style="flex: 1">Nola lo egin duzu?</span><span class="dim">Emozionala</span></div>
+<div class="item"><span style="color: #57606A">3</span><span style="flex: 1">Nire jendea (zirkuluak)</span><span class="dim">Soziala</span></div>
+<button type="button" class="btn2" style="margin-top: 8px">+ Gehitu katalogoko jarduerak</button>
+</div>
+<div class="fld"><label for="cd">Hartzaileak</label><select id="cd" class="inp"><option>Nire pertsona guztiak (12)</option><option>Aukeratu pertsonak…</option></select></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div class="fld"><label for="ci">Hasiera</label><input id="ci" class="inp" value="16/11/2026"></div>
+<div class="fld"><label for="cf">Amaiera</label><input id="cf" class="inp" value="31/05/2027"></div>
+<div class="fld"><label for="cp">Zenbatean behin</label><input id="cp" class="inp" value="{{sel.cada}}"></div>
+<div class="fld"><label for="cs">Jarduerak aldi bakoitzean (gehienez 2)</label><input id="cs" class="inp" value="2"></div>
+</div>
+<div style="padding: 10px 12px; border-radius: 8px; background: #EEF8F5; font-size: 13px; line-height: 18px; color: #0B5F54">{{sel.resumen}}</div>
+<div style="display: flex; gap: 10px; justify-content: flex-end"><button type="button" class="btn2">Utzi</button><button type="button" class="btn">Gorde</button></div>
+</form>
+</div>
+<div style="padding: 14px 16px; border-radius: 12px; background: #FFFFFF; border: 1px dashed #8C959F; font-size: 14px; line-height: 20px; color: #424A53">Diseinu-oharra (v1): saio bakoitzak egiteko dauden hurrengo N jarduerak eskaintzen ditu, ordenan. Ausazkotasunik gabe, jarduerako maiztasunik eta baldintzazko araurik gabe. Behaketa profesionala (proba fisikoak, erorikoak, medikazioa…) ez da kanpainen parte: pertsona bakoitzaren fitxan eguneratzen da (P02).</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":860}}'>
+class Component extends DCLogic {
+renderVals() {
+const C = [
+{ nombre: 'Hasierako ebaluazio integrala', cada: 'Egunero', resumen: '2 jarduera egunean, kanpaina osatu arte.' },
+{ nombre: 'Jarraipen emozionala eta soziala', cada: 'Astero', resumen: '2 jarduera astean, 2027/05/31ra arte.' },
+{ nombre: 'Jarraipen fisikoa', cada: 'Hilero', resumen: '2 jarduera hilean, 2027/05/31ra arte.' }
+];
+const s = this.state && this.state.sel !== undefined ? this.state.sel : 1;
+const v = { sel: C[s] };
+C.forEach((c, i) => { v['c' + i] = { fondo: i === s ? '#EEF8F5' : 'transparent', pressed: i === s ? 'true' : 'false', borde: i === s ? '#0F7A6C' : '#8C959F', color: i === s ? '#0F7A6C' : '#1F2328', pick: () => this.setState({ sel: i }) }; });
+return v;
+}
+}
+</script>
+</body>
+</html>

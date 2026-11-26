@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>U07 · Microtarea cognitiva</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0F7A6C}a:hover{color:#0B5F54}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; padding: 24px 24px 28px; display: flex; flex-direction: column; gap: 16px; background: #F6F7F9; font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; color: #1F2328">
+<div style="display: flex; align-items: center; gap: 12px">
+<a href="U04-Preguntas.dc.html" aria-label="Volver" style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 12px; border: 2px solid #8C959F; display: flex; align-items: center; justify-content: center; color: #1F2328"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+<div style="flex: 1; display: flex; gap: 6px" aria-label="Actividad 2 de 2"><div style="flex: 1; height: 12px; border-radius: 6px; background: #0F7A6C"></div><div style="flex: 1; height: 12px; border-radius: 6px; background: #0F7A6C"></div></div>
+<div style="font-size: 16px; color: #57606A">2 de 2</div>
+</div>
+<div style="font-size: 25px; line-height: 31px; font-weight: 700">{{pregunta}}</div>
+<sc-if value="{{fase1}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 12px; align-items: stretch">
+<div style="height: 140px; border-radius: 18px; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="108" height="108" viewBox="0 0 64 64" role="img" aria-label="Pictograma: llave"><path fill-rule="evenodd" fill="#F2A900" d="M7 32 a13 13 0 1 0 26 0 a13 13 0 1 0 -26 0 Z M15 32 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 Z"></path><rect x="30" y="28" width="28" height="8" rx="2" fill="#F2A900"></rect><rect x="47" y="35" width="7" height="9" rx="2" fill="#F2A900"></rect></svg></div>
+<div style="height: 140px; border-radius: 18px; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="108" height="108" viewBox="0 0 64 64" role="img" aria-label="Pictograma: sol"><circle cx="32" cy="32" r="13" fill="#F2A900"></circle><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(0 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(45 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(90 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(135 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(180 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(225 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(270 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(315 32 32)"></rect></svg></div>
+<div style="height: 140px; border-radius: 18px; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="108" height="108" viewBox="0 0 64 64" role="img" aria-label="Pictograma: taza de desayuno"><path fill-rule="evenodd" fill="#E4572E" d="M42 26 a10 10 0 1 1 0 20 a10 10 0 1 1 0 -20 Z M42 31 a5 5 0 1 0 0 10 a5 5 0 1 0 0 -10 Z"></path><rect x="10" y="20" width="36" height="34" rx="8" fill="#E4572E"></rect><rect x="10" y="20" width="36" height="7" fill="#F7C9A0"></rect></svg></div>
+</div>
+<button type="button" onClick="{{verlas}}" style="height: 60px; border-radius: 16px; background: #FFFFFF; border: 2px solid #0F7A6C; font-family: inherit; font-size: 20px; font-weight: 700; color: #0F7A6C">Ya me las sé</button>
+</sc-if>
+<sc-if value="{{fase2}}" hint-placeholder-val="{{ false }}">
+<div style="font-size: 18px; color: #424A53">Toca las 3 que has visto antes.</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<button type="button" onClick="{{m0.pick}}" aria-pressed="{{m0.pressed}}" style="min-height: 128px; border-radius: 16px; background: #FFFFFF; border: {{m0.borde}}; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-family: inherit; font-size: 17px; font-weight: 700; color: #1F2328"><svg width="72" height="72" viewBox="0 0 64 64" role="img" aria-label="Pictograma: taza de desayuno"><path fill-rule="evenodd" fill="#E4572E" d="M42 26 a10 10 0 1 1 0 20 a10 10 0 1 1 0 -20 Z M42 31 a5 5 0 1 0 0 10 a5 5 0 1 0 0 -10 Z"></path><rect x="10" y="20" width="36" height="34" rx="8" fill="#E4572E"></rect><rect x="10" y="20" width="36" height="7" fill="#F7C9A0"></rect></svg>Taza</button>
+<button type="button" onClick="{{m1.pick}}" aria-pressed="{{m1.pressed}}" style="min-height: 128px; border-radius: 16px; background: #FFFFFF; border: {{m1.borde}}; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-family: inherit; font-size: 17px; font-weight: 700; color: #1F2328"><svg width="72" height="72" viewBox="0 0 64 64" role="img" aria-label="Pictograma: carta"><rect x="6" y="14" width="52" height="38" rx="6" fill="#FFFFFF"></rect><polygon points="6,18 32,38 58,18 58,22 32,42 6,22" fill="#9CC9BE"></polygon></svg>Carta</button>
+<button type="button" onClick="{{m2.pick}}" aria-pressed="{{m2.pressed}}" style="min-height: 128px; border-radius: 16px; background: #FFFFFF; border: {{m2.borde}}; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-family: inherit; font-size: 17px; font-weight: 700; color: #1F2328"><svg width="72" height="72" viewBox="0 0 64 64" role="img" aria-label="Pictograma: sol"><circle cx="32" cy="32" r="13" fill="#F2A900"></circle><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(0 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(45 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(90 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(135 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(180 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(225 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(270 32 32)"></rect><rect x="30" y="4" width="4" height="10" rx="2" fill="#F2A900" transform="rotate(315 32 32)"></rect></svg>Sol</button>
+<button type="button" onClick="{{m3.pick}}" aria-pressed="{{m3.pressed}}" style="min-height: 128px; border-radius: 16px; background: #FFFFFF; border: {{m3.borde}}; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-family: inherit; font-size: 17px; font-weight: 700; color: #1F2328"><svg width="72" height="72" viewBox="0 0 64 64" role="img" aria-label="Pictograma: gota de agua, ducha"><path d="M32 6 C 22 22, 14 32, 14 42 a18 18 0 0 0 36 0 C 50 32, 42 22, 32 6 Z" fill="#5B8CFF"></path></svg>Agua</button>
+<button type="button" onClick="{{m4.pick}}" aria-pressed="{{m4.pressed}}" style="min-height: 128px; border-radius: 16px; background: #FFFFFF; border: {{m4.borde}}; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-family: inherit; font-size: 17px; font-weight: 700; color: #1F2328"><svg width="72" height="72" viewBox="0 0 64 64" role="img" aria-label="Pictograma: llave"><path fill-rule="evenodd" fill="#F2A900" d="M7 32 a13 13 0 1 0 26 0 a13 13 0 1 0 -26 0 Z M15 32 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 Z"></path><rect x="30" y="28" width="28" height="8" rx="2" fill="#F2A900"></rect><rect x="47" y="35" width="7" height="9" rx="2" fill="#F2A900"></rect></svg>Llave</button>
+<button type="button" onClick="{{m5.pick}}" aria-pressed="{{m5.pressed}}" style="min-height: 128px; border-radius: 16px; background: #FFFFFF; border: {{m5.borde}}; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-family: inherit; font-size: 17px; font-weight: 700; color: #1F2328"><svg width="72" height="72" viewBox="0 0 64 64" role="img" aria-label="Pictograma: televisión"><rect x="6" y="12" width="52" height="34" rx="5" fill="#424A53"></rect><rect x="11" y="17" width="42" height="24" rx="3" fill="#5B8CFF"></rect><rect x="28" y="46" width="8" height="8" fill="#424A53"></rect><rect x="18" y="52" width="28" height="5" rx="2.5" fill="#424A53"></rect></svg>Tele</button>
+</div>
+</sc-if>
+<a href="U08-Fin.dc.html" style="margin-top: auto; height: 64px; border-radius: 16px; background: #0F7A6C; color: #FFFFFF; font-size: 22px; font-weight: 700; display: flex; align-items: center; justify-content: center; text-decoration: none">Siguiente</a>
+<div style="padding: 10px 14px; border-radius: 12px; background: #FFFFFF; border: 1px dashed #8C959F; font-size: 13px; line-height: 18px; color: #57606A">Mecánica 2 · Microtarea cognitiva. Pulsa «Ya me las sé» para ver la 2.ª fase. Se guardan aciertos, errores y tiempo: medida objetiva comparable en el tiempo.</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const on = s.on || {};
+const v = { fase1: !s.fase2, fase2: !!s.fase2, verlas: () => this.setState({ fase2: true }), pregunta: s.fase2 ? '¿Cuáles has visto?' : 'Mira bien estas 3 imágenes' };
+[0,1,2,3,4,5].forEach((i) => { v['m' + i] = { pressed: on[i] ? 'true' : 'false', borde: on[i] ? '4px solid #0F7A6C' : '2px solid #D0D7DE', pick: () => this.setState({ on: { ...on, [i]: !on[i] } }) }; });
+return v;
+}
+}
+</script>
+</body>
+</html>
